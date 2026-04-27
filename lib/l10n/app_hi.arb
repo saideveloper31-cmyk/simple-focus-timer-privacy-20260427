@@ -1,0 +1,64 @@
+{
+  "@@locale": "hi",
+  "menuHowToUse": "कैसे उपयोग करें",
+  "menuRecommendedApps": "अनुशंसित ऐप्स",
+  "cancel": "रद्द करें",
+  "howToUse1Title": "1. एक उपलब्धि जोड़ें",
+  "howToUse1Desc": "होम स्क्रीन के नीचे दाईं ओर '+' बटन का उपयोग करके अपनी उपलब्धियों को रिकॉर्ड करें।\nआप शीर्षक, तारीख, मेमो, साथ ही एक फोटो और ट्रॉफी का रंग और आकार चुन सकते हैं।",
+  "howToUse2Title": "2. ट्रॉफियों को पुनर्व्यवस्थित करें",
+  "howToUse2Desc": "आप शेल्फ पर प्रदर्शित ट्रॉफियों को 'लंबे समय तक दबाकर' और 'खींचकर' किसी भी स्थिति में ले जा सकते हैं।\nआप उन्हें स्क्रीन के ऊपर दाईं ओर 'क्रमबद्ध करें' से एक बार में क्रमबद्ध भी कर सकते हैं।",
+  "howToUse3Title": "3. SNS पर साझा करें",
+  "howToUse3Desc": "सजी हुई ट्रॉफी पर टैप करके विवरण स्क्रीन खोलें और इसे 𝕏, LINE आदि पर साझा करें।\nआप कैमरा आइकन से पूरी शेल्फ को एक छवि के रूप में सहेज और साझा भी कर सकते हैं।",
+  "howToUse4Title": "4. श्रेणियों को अनुकूलित करें",
+  "howToUse4Desc": "आप ट्रॉफी जोड़ें स्क्रीन पर 'श्रेणी' में 'संपादित करें' बटन से अपनी खुद की मूल श्रेणियां बना सकते हैं।\nअपने पसंदीदा आइकन और रंग चुनें!",
+  "categoryWork": "काम",
+  "categoryPrivate": "निजी",
+  "skip": "रोकें",
+  "next": "शुरू करें",
+  "appPromoOpenError": "स्टोर पेज नहीं खुल सका।",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "सिंपल फोकस टाइमर",
+  "notificationFinishedToBreakBody": "चलिए थोड़ा ब्रेक लेते हैं।",
+  "notificationFinishedToFocusBody": "चलिए अगला फोकस सत्र शुरू करें।",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "सिंपल फोकस टाइमर"
+}

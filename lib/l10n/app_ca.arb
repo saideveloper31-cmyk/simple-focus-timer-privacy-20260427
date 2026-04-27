@@ -1,0 +1,64 @@
+{
+  "@@locale": "ca",
+  "menuHowToUse": "Com utilitzar",
+  "menuRecommendedApps": "Aplicacions recomanades",
+  "cancel": "Cancel·la",
+  "howToUse1Title": "1. Afegeix un assoliment",
+  "howToUse1Desc": "Enregistreu el que heu aconseguit o el que us va fer feliç amb el botó \"+\" a la part inferior dreta de la pantalla superior.\nPodeu triar el títol, la data, la nota, així com una foto i el color i la forma del trofeu.",
+  "howToUse2Title": "2. Reordenar trofeus",
+  "howToUse2Desc": "Podeu moure els trofeus que es mostren a la prestatgeria a qualsevol posició si els \"premeu llargament\" i els \"arrossegueu\".\nTambé podeu ordenar-los tots alhora des de \"Ordenar\" a la part superior dreta de la pantalla.",
+  "howToUse3Title": "3. Comparteix a SNS",
+  "howToUse3Desc": "Toqueu un trofeu decorat per obrir la pantalla de detalls i compartir-lo a 𝕏 (abans Twitter), LINE, etc.\nTambé podeu desar i compartir tot el prestatge com a imatge des de la icona de la càmera a la part superior dreta de la pantalla superior.",
+  "howToUse4Title": "4. Personalitza les categories",
+  "howToUse4Desc": "Podeu crear les vostres pròpies categories originals des del botó \"Edita\" a \"Categoria\" a la pantalla d'afegir trofeus.\nTria les teves icones i colors preferits i gaudeix de l'organització!",
+  "categoryWork": "Treballar",
+  "categoryPrivate": "Privat",
+  "skip": "Pausa",
+  "next": "Inicia",
+  "appPromoOpenError": "No s'ha pogut obrir la pàgina de la botiga.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Temporitzador de Concentració Simple",
+  "notificationFinishedToBreakBody": "Fem una pausa.",
+  "notificationFinishedToFocusBody": "Comencem la següent sessió de concentració.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Temporitzador de Concentració Simple"
+}

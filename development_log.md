@@ -1,0 +1,232 @@
+# Development Log
+
+## 2026-04-19 (JST)
+- 作業ディレクトリの整理: `build/`・`store_metadata/`・`store_metadata_variants/`・`README_STORE.md`・`screenshots_tmp/`・`ios|android/fastlane/report.xml`・スクリーンショット実ファイルを削除し、`screenshots/ios|android` の空枠のみ再作成。空だった `assets/images/` を削除し `assets/.gitkeep` を追加。
+- `.gitignore` に `store_metadata_variants/` と `**/fastlane/report.xml`（および Preview）を明記。`scripts/cleanup_generated.sh` にストア生成物・Fastlane ログの削除を追記。`repo-publish-safety.mdc` の生成物一覧を同期。
+- 今後の量産開発向けに **feature-first** 構成へ整理（`lib/features/home/presentation/` にホーム画面、`lib/core/` にテーマ・Riverpodプロバイダ・アプリシェル）。
+- `lib/main.dart` はエントリ（`MobileAds` 初期化・`ProviderScope`・`runApp`）と `MyApp` の再エクスポートに集約し、統合テストの `import 'package:template/main.dart'` を維持。
+- ライト/ダークテーマを `lib/core/theme/app_theme.dart` に分離。
+- インタースティシャル/リワード用 `Provider` を `lib/core/providers/ad_providers.dart` へ移動。
+- スクリーンショット用 `LOCALE` 固定は `kScreenshotLocaleEnv`（`lib/core/app/app_widget.dart`）に集約。
+- `flutter analyze` / `flutter test` で問題なしを確認。
+- 新規アプリ依頼の手順を均一化するため `prompts/flutter_store_release_prompt.md` を再構成（依頼フォーマット・フェーズ A〜E・関連ルール一覧・完了報告テンプレートを追加）。
+- `.cursor/rules/new-app-development.mdc` を新設（常時適用）。既存の `localization-languages` / `store-metadata-automation` / `app-open-ad-behavior` / `repo-publish-safety` からプロンプトへ相互参照を追加。
+
+## 2026-04-13 (JST)
+- テンプレートを「広告 + 多言語化」中心の最小構成へ再編成。
+- `lib/main.dart` を再構築し、2ボタン（インタースティシャル/リワード）と常時バナー表示の単一画面へ変更。
+- 広告関連を `lib/core/ads/` に分離（ID管理、App Open、Interstitial、Rewarded、Banner）。
+- iOSトラッキング許可（ATT）は既存の多言語 `InfoPlist.strings` を維持しつつ、起動時処理に統合。
+- 既存のスクリーンショット自動撮影と Fastlane(App Store Connect) 連携ファイルは維持。
+- `integration_test/screenshot_test.dart` を最小UI向けに更新し、スクリーンショット撮影フローを継続可能に調整。
+- 新規UI文言を10言語のARB/ローカライズDartに追加。
+- `pubspec.yaml` の依存を最小化しつつ、スクリーンショット用途の `integration_test` は維持。
+- Firebase未使用化のため、`android/app/google-services.json`・`ios/Runner/GoogleService-Info.plist`・`firebase.json` を削除。
+- Android/iOSビルド設定から Firebase 参照（Google Servicesプラグイン、Xcodeリソース登録）を除去。
+- 不要ファイル削除: `lib/generated/*`, `check_l10n_all.dart`, `*.iml`, `ios/fastlane/report.xml`, `ios/fastlane/Preview.html`。
+- 生成物整理: `ios/Flutter/flutter_export_environment.sh`, `ios/Flutter/Generated.xcconfig`, 未使用アセット `assets/images/icon.png` を削除。
+- `README.md` を最小テンプレート向け内容へ全面更新し、現在のフォルダ階層と初期手順を明記。
+- `flutter clean` を実行し、`build/`・`.dart_tool/`・`.flutter-plugins-dependencies` などの生成物を削除。
+- ルート配下の不要メタファイル `/.DS_Store`, `assets/.DS_Store` を削除してディレクトリを整理。
+- テスト配置をFlutter標準に合わせて変更（`integration_test/` と `test_driver/` へ移動）、`generate_screenshots.sh` の参照先も更新。
+- アプリ画面上のスクリーンショット用UI（ダミーFAB）を削除し、申請用の自動スクリーンショット機能（`integration_test` + `test_driver`）のみ維持。
+
+## 2026-04-14 (JST)
+- Android申請フロー向けに `android/fastlane/` を新規追加し、`upload_new` / `upload_update` レーンを実装。
+- `screenshots/android/<locale>` を Play Console の `fastlane/metadata/android/<locale>/images/phoneScreenshots` 形式へ自動変換する処理を追加。
+- 10言語分の Play Console メタデータ（title / short_description / full_description / changelog）を Fastfile から自動生成するように設定。
+- 認証とパッケージ名を環境変数化するため `android/fastlane/.env.default` と `android/fastlane/Appfile` を追加。
+- `README.md` に Android のスクリーンショット生成〜Play Console 自動アップロード手順を追記。
+- iOS/AndroidのFastlane実行時に `store_metadata/[言語コード]/` を自動生成し、各言語の申請文言をテキストファイルで出力する処理を追加。
+- `README_STORE.md` の自動生成を追加し、10言語分のアプリ名・短い説明を一覧で確認できるように改善。
+- 禁止表現（例:「無料」「No.1」）の簡易バリデーションを実装し、申請文言のガイドライン逸脱を事前検知するように調整。
+- `generate_screenshots_android.sh` をデバイス単位の並行実行へ変更し、複数エミュレータを同時起動して撮影できるように改善。
+- 並行撮影時のファイル競合を防ぐため、デバイス固有プレフィックスでスクリーンショットを抽出・移動する処理を追加。
+- `generate_screenshots.sh`（iOS）もデバイス並行撮影に対応し、出力先を `screenshots/ios/[locale]/` へ分離。
+- `generate_screenshots_all.sh` を追加し、iOS/Androidのスクリーンショット撮影を1コマンドで並行実行できるように改善。
+- iOS Fastlaneの `screenshots_path` を `../screenshots/ios` に変更し、プラットフォーム別出力へ整合。
+- `upload_stores_all.sh` を追加し、App Store Connect と Google Play Console へのアップロードを1コマンドで並行実行できるように改善。
+- `--with-screenshots` オプションを追加し、撮影から両ストアアップロードまでを単一コマンドで実行可能に調整。
+- Androidの広告表示安定化のため `AndroidManifest.xml` に `INTERNET` / `ACCESS_NETWORK_STATE` / `AD_ID` 権限を明示追加。
+- AdMob App IDを `AndroidManifest.xml` 直書きからGradleの `manifestPlaceholders["admobAppId"]` 管理へ変更し、環境別差し替えを容易化。
+- Java Runtime未検出を解消するため、Homebrewで `openjdk@17` を導入し、`~/.zshrc` に `JAVA_HOME` と `PATH` を自動設定。
+- Java導入後、Gradleタスク `:app:processDebugMainManifest` が実行可能になったことを確認。
+- スクリーンショット統合実行中に発生したRiverpod例外を解消するため、`integration_test/screenshot_test.dart` で `MyApp` を `ProviderScope` でラップする修正を実施。
+- Androidのスクショスクリプトを改善し、AVD自動検出（インストール済みAVDから選択）・起動タイムアウト・必須コマンドチェックを追加。
+- Androidのv1 embedding判定エラー対策として、`AndroidManifest.xml` に `flutterEmbedding=2` のmeta-dataを追加。
+- Androidビルド時の `@string/app_name` 未定義エラー対策として、`android/app/src/main/res/values/strings.xml` を追加。
+- Android / iOS のアプリ ID を `com.example.template` に統一（旧: Android `com.example.pimo`、iOS `com.example.hapicolle`）。
+- スクリーンショット生成を再実行し、iOS/Androidともに全10言語の申請用画像が生成されることを確認。
+- `upload_stores_all.sh` にUTF-8ロケール設定を追加し、日本語パス環境でのfastlane文字コードエラーを抑制。
+
+## 2026-04-15 (JST)
+- `flutter test` がテストファイル未配置で失敗しないよう、`test/widget_test.dart` を追加（英語ロケールでの `AppLocalizations` 解決のみ検証。広告初期化は行わない）。
+- `generate_screenshots.sh` に iOS Simulator 自動起動処理を追加し、`simctl bootstatus` で起動完了を待ってから `flutter drive` を開始するよう改善。
+- `.cursor/rules/autonomy-no-wait-approval.mdc` を追加し、「承認待ちせず自律進行（危険操作や公開系は除外）」ルールを常時適用として明文化。
+- Fastlane にアップロードなしで `store_metadata` を生成できる専用レーン（`ios/android generate_metadata_only`）を追加し、README に実行手順を追記。
+- テンプレート実行検証として `flutter analyze` / `flutter test` / `flutter build apk --debug` / 各スクショスクリプトの構文チェックを実施し、成功を確認。
+- Fastlane 実行時の文字コード不整合対策として `ios/fastlane/Fastfile` と `android/fastlane/Fastfile` 先頭に `# encoding: UTF-8` を追加。
+- `fastlane ios generate_metadata_only` / `fastlane android generate_metadata_only` を実行し、`store_metadata`（10言語）と `README_STORE.md` の生成を確認（アップロードは未実行）。
+- 不要生成物の整理として `build/`、`.dart_tool/`、`.flutter-plugins-dependencies`、ルート `fastlane/` 空フォルダ、`.DS_Store`、`screenshots/` 直下の中間ロケールフォルダを削除（`screenshots/ios` と `screenshots/android` は保持）。
+- iOS メタデータに `privacy_url`（英語URL）を追加し、`store_metadata/[locale]/privacy_policy_url.txt` へ出力するよう `ios/fastlane/Fastfile` と `README.md` を更新。
+- `lib/main.dart` のホーム画面レイアウトをレスポンシブ化し、狭い画面では縦積み・広い画面では2カラム、かつ `SingleChildScrollView` でオーバーフローを防止する構成へ改善。
+- ダークモード対応として `MaterialApp` に `themeMode: ThemeMode.system` と `darkTheme` を追加し、ライト/ダーク両テーマで Material 3 の配色を適用。
+- 端末間で見え方を統一するため、`lib/main.dart` の操作パネルをスマホ/タブレット共通の縦積み構成へ統一し、中央寄せ＋固定最大幅で情報設計と操作導線を揃えた。
+- `lib/main.dart` のアクションボタンに端末幅連動の自動サイズ調整を追加し、スマホ/タブレットで高さ・余白・文字サイズを最適化してタップ性を維持。
+- 横画面スクショ機能は運用上の負荷・不安定さのため削除し、縦画面のみの自動撮影に戻した（`integration_test/screenshot_test.dart` と各 `generate_screenshots*.sh`）。
+- 不要生成物の整理として `build/`、`.dart_tool/`、`.flutter-plugins-dependencies`、`.DS_Store`、`screenshots/en-US`（中間出力の残骸）を削除（`screenshots/ios` と `screenshots/android` は保持）。
+- GitHub Pagesで公開できる英語版プライバシーポリシーを追加（`docs/privacy_policy_en.md` / `docs/privacy_policy_en.html` / `docs/index.html`）。
+- `scripts/generate_privacy_policy.sh` を追加し、JST日付入りのポリシー文書（Markdown/HTML）を自動生成できるようにした。
+- `scripts/github_pages_first_setup.sh` を追加し、GitHub初心者向けにリポジトリ作成〜push〜Pages有効化前段までを自動化。
+- `.github/workflows/deploy-privacy-policy.yml` を追加し、`main` への push 時にポリシーHTMLを GitHub Pages へ自動デプロイできる構成にした。
+- `ios/fastlane/Fastfile` の `PRIVACY_POLICY_URL` を `GITHUB_PAGES_BASE_URL` 環境変数ベースへ変更し、メタデータ出力を GitHub Pages URL に対応させた。
+- AI作業用に `prompts/privacy_policy_prompt.md` と `prompts/github_pages_publish_prompt.md` を追加。
+- GitHub公開時の安全対策として `.gitignore` を強化し、機密ファイル（`.env`, 鍵/証明書, 認証JSON）と生成物（`screenshots`, `store_metadata`, `README_STORE.md` など）を除外設定。
+- `.cursor/rules/repo-publish-safety.mdc` を追加し、公開時の除外対象と運用手順（`git status --ignored` / `git rm --cached`）をルール化。
+- AIプロンプトを `prompts/flutter_store_release_pronpt.md` に統合し、既存の `privacy_policy_prompt.md` / `github_pages_publish_prompt.md` を整理削除。
+- `prompts/flutter_store_release_pronpt.md` を新規アプリ一気通貫用の実行指示フォーマットへ更新し、本文内にプライバシーポリシー生成（`scripts/generate_privacy_policy.sh`）と GitHub Pages 公開手順（`scripts/github_pages_first_setup.sh` / `GITHUB_PAGES_BASE_URL`）を追記。
+- `ios/fastlane/Fastfile` の App Store Connect 認証情報をハードコードから環境変数必須に変更し、認証はアップロードlane実行時のみ行うようにして機密情報露出面を削減。
+- `ios/fastlane/.env.default` をダミー値へ差し替え、`.p8` をリポジトリ外で管理する運用に更新。
+- `scripts/security_check.sh` を追加し、公開前に鍵・トークン・ハードコード秘密情報の検出を自動化。
+- App Store Connect の `.p8` 鍵をリポジトリ外（`/Users/sakamotoyui/authkey/`）へ移動した運用に合わせ、`ios/fastlane/.env` を作成して外部絶対パスを参照するよう設定。
+- `bash scripts/security_check.sh` を再実行し、秘密鍵のリポジトリ内残存がないことを確認（pass）。
+- `scripts/github_pages_first_setup.sh` を更新し、GitHub へ push する内容を「プライバシーポリシー関連ファイルのみ」に限定する運用へ変更。
+- `README.md` と `prompts/flutter_store_release_pronpt.md` に「GitHub へはプライバシーポリシー関連のみ公開」の方針を明記。
+- `prompts/flutter_store_release_pronpt.md` に、プライバシーポリシーファイル名をアプリごとの命名（`privacy_policy_[app_name]_en.*`）で作成するルールを追記。
+- App Open 広告の表示挙動を修正し、コールドスタート時のみ表示・バックグラウンド復帰時（`resumed`）は非表示に変更。
+- `.cursor/rules/app-open-ad-behavior.mdc` を追加し、App Open 広告の表示方針（起動時のみ）をルール化。
+- 新規複製時のシミュレータ実行エラー再発防止として、`flutter_store_release_pronpt.md` の自動置換対象に `package:template/...`（テスト/統合テスト）を追加し、固定 package 名残存を防ぐ手順を明記。
+- `scripts/rename_project.sh` を新規追加し、テンプレ複製後に `pubspec name` / Android `applicationId` / iOS `bundle identifier` / `package:template/...` import / MainActivity package パスを一括置換できるようにした（dry-run 対応）。
+- Android 側の申請データ整備を iOS と揃えるため、`android/fastlane/Fastfile` に `GITHUB_PAGES_BASE_URL` / `PRIVACY_POLICY_URL` を追加し、`store_metadata/[locale]/privacy_policy_url.txt` を自動出力するようにした。
+- `README.md` のメタデータ生成項目を更新し、`privacy_policy_url.txt` を iOS/Android 共通の申請情報管理ファイルとして明記。
+
+## 2026-04-15 (JST) - Screenshot/ASO Improvements
+- `generate_screenshots.sh` / `generate_screenshots_android.sh` を改善し、依存解決を先頭1回化（`flutter pub get`）しつつ `flutter drive --no-pub` で撮影ループを高速化。
+- `SCREENSHOT_RETRY_COUNT`（既定1）を追加し、ロケール撮影失敗時に自動で1回再試行する安定化処理を実装。
+- `generate_screenshots_all.sh` から `verify_screenshots.sh` を自動実行し、言語ごとの枚数・最小ファイルサイズを機械検証できるようにした。
+- `verify_screenshots.sh` を新規追加（`screenshots/ios` / `screenshots/android` の欠落検知と品質チェック）。
+- `scripts/generate_aso_variants.sh` を追加し、10言語の `variant_a` / `variant_b`（app_name/subtitle/short_description）を `store_metadata_variants/` に生成できるようにした。
+- 広告可観測性向上として `AdSetup.debugLog()` と `ADS_DEBUG_LOG` を追加し、App Open / Interstitial / Rewarded のブロック理由と表示イベントを開発時ログ出力可能にした。
+- `scripts/deploy_privacy_policy_and_sync_metadata.sh` を追加し、GitHub Pages デプロイ完了後に公開URLを取得して `ios/fastlane/.env` / `android/fastlane/.env` の `GITHUB_PAGES_BASE_URL` へ自動反映し、`fastlane ios/android generate_metadata_only` まで一括実行できるようにした。
+- `ios/fastlane/.env.default` と `android/fastlane/.env.default` に `GITHUB_PAGES_BASE_URL` の雛形を追記し、URL設定漏れを防止した。
+- `README.md` に「デプロイ→URL取得→メタデータ反映」自動化手順を追記した。
+- `scripts/deploy_privacy_policy_and_sync_metadata.sh` と `scripts/github_pages_first_setup.sh` を強化し、GitHub リポジトリの存在確認（既存使用）/ 未存在時の自動新規作成 / GitHub Pages 自動有効化（workflow build）をコード側で明示的に処理するようにした。
+
+## 2026-04-16 (JST)
+- 多言語対応を15言語へ拡張（追加: ベトナム語/ロシア語/アラビア語/フランス語/タイ語）。
+- `lib/l10n` に `app_vi.arb` / `app_ru.arb` / `app_ar.arb` / `app_fr.arb` / `app_th.arb` を追加。
+- iOS の `Info.plist` に `CFBundleLocalizations` を追加し、`ios/Runner/*.lproj/InfoPlist.strings` も5言語分追加。
+- スクリーンショット生成・検証スクリプト、Fastlane メタデータ定義、ASOバリアント生成のロケール一覧を15言語へ更新。
+- `.cursor/rules/localization-languages.mdc` と `prompts/flutter_store_release_pronpt.md` を追加し、言語運用ルールと作業プロンプトを15言語前提へ修正。
+- スクリーンショットで言語別キャッチコピーを表示できるよう、`screenshotCatchcopy` を15言語ARBへ追加し、`lib/main.dart` のボタンパネル先頭へ表示UIを実装。
+- 各言語でキャッチコピーが途切れないことを確認するため `test/screenshot_catchcopy_layout_test.dart` を追加し、アラビア語で省略が起きる問題を検出。`lib/main.dart` のキャッチコピー表示を行数制限なしの折り返し表示へ修正して全言語テストを通過。
+- アラビア語（RTL）表示の追加検証として、`test/screenshot_catchcopy_layout_test.dart` に `TextDirection.rtl` と主要文言（キャッチコピー/2ボタン）の省略なしを確認するテストを追記し、`flutter test` / `flutter analyze` で正常を確認。
+- アラビア語表示の再確認として、同テストに Drawer 表示時の文言確認とタブレット幅（1024x1366）での主要文言省略なし確認を追加し、全テスト通過を確認。
+- iOS/Android 申請作業の手入力を減らすため、`ios/fastlane/Fastfile` と `android/fastlane/Fastfile` の `store_metadata` 自動生成項目を拡張。`promotional_text`、カテゴリ、連絡先、審査メモ、データセーフティ/コンテンツレーティング補助メモなどを追加し、`store_metadata/_submission/ios|android/` に共通テンプレートを出力するよう改善。
+- 申請連絡先の運用漏れを防ぐため、`ios/fastlane/.env.default` と `android/fastlane/.env.default` に連絡先環境変数（Sakamoto Yui / +81-80-8491-1749 / sai.developer31@gmail.com）を追記。
+- ルール/プロンプトを更新し、申請メタデータ自動化を必須運用として明文化（`.cursor/rules/store-metadata-automation.mdc` 追加、`prompts/flutter_store_release_pronpt.md` 更新）。
+- `ios/fastlane/.env` と `android/fastlane/.env` に連絡先実値を反映し、`fastlane ios/android generate_metadata_only` を再実行して `store_metadata/_submission/*` の出力を更新。
+- 多言語対応をさらに拡張し、トルコ語（tr-TR）・イタリア語（it-IT）・ポーランド語（pl-PL）・オランダ語（nl-NL）・マレー語（ms）を追加（合計20言語）。
+- 追加対象として `lib/l10n/app_tr.arb` / `app_it.arb` / `app_pl.arb` / `app_nl.arb` / `app_ms.arb` を作成し、`flutter gen-l10n` を再実行。
+- スクリーンショット生成・検証スクリプト、`integration_test/screenshot_test.dart` のロケール変換、`ios/Runner/Info.plist` の `CFBundleLocalizations`、`ios/Runner/*.lproj/InfoPlist.strings` を20言語に同期。
+- `ios/fastlane/Fastfile`・`android/fastlane/Fastfile`・`scripts/generate_aso_variants.sh` を20言語対応へ更新。
+- `.cursor/rules/localization-languages.mdc` と `prompts/flutter_store_release_pronpt.md` を20言語前提に更新。
+- 追加5言語（tr/it/pl/nl/ms）について、主要UI文言（広告ボタン・エラーメッセージ・キャッチコピー・おすすめアプリ）をネイティブ翻訳へ更新。
+- `ios/Runner/{tr,it,pl,nl,ms}.lproj/InfoPlist.strings` の権限文言を翻訳し、iOS審査時の表示文言を改善。
+- `ios/fastlane/Fastfile` と `android/fastlane/Fastfile` の新規5言語メタデータ（アプリ名/サブタイトル/プロモ文/説明/キーワード/リリースノート）を翻訳し、`store_metadata` を再生成。
+- `scripts/generate_aso_variants.sh` の新規5言語バリアント文言を翻訳。
+- 新規5言語の未翻訳キーを追加で翻訳し、`lib/l10n/app_{tr,it,pl,nl,ms}.arb` の主要文言をネイティブ化。プレースホルダ破損（`{title}` / `{memo}` / `{count}`）も修正。
+- 新規5言語の追加校正として、残っていた英語同一キー（menu/memo/hobby/dashboard など）を文脈に合わせて自然なローカライズへ調整し、再度 `flutter gen-l10n` / `flutter analyze` / `flutter test` を実行して整合を確認。
+- 新規5言語の最終ブラッシュアップとして、トルコ語・ポーランド語の発音記号付き表記、オランダ語の複数形表記（trofeeën）などを反映し、`ios/fastlane/Fastfile`・`android/fastlane/Fastfile`・`scripts/generate_aso_variants.sh`・ARB文言の訴求トーンを統一。`fastlane ios/android generate_metadata_only` を再実行して出力を更新。
+- `prompts/flutter_store_release_pronpt.md` に翻訳品質ポリシーを追記し、英語残存チェック・プレースホルダ破損チェック・スクショ上の省略確認を実行チェックリストへ追加。
+- リリース前自動チェックとして `scripts/check_release_quality.py`（ARB英語残存/プレースホルダ整合性/iOS lproj整合性/store_metadata 推奨文字数）と、ワンコマンド実行用の `scripts/release_preflight.sh` を追加し、プロンプトのチェックリストを更新。
+- ARB の英語残存（en と完全一致）を機械翻訳で段階的に埋めるため、`scripts/auto_translate_arb_english_matches.py` を追加（プレースホルダ保護・不整合時はスキップ）。`ar/fr/ru/th/vi/ms` を対象に一部キーを自動翻訳し、`flutter gen-l10n` とテストで動作確認。
+- スクリーンショット撮影時間短縮のため、`generate_screenshots.sh` / `generate_screenshots_android.sh` に `LOCALES_OVERRIDE` と `SCREENSHOTS_ROOT`（並列衝突回避）を追加し、ロケール分割並列実行の `scripts/generate_screenshots_locales_parallel.sh` を追加。`integration_test/screenshot_test.dart` は `pumpAndSettle()` 多用を避け、必要Widget出現ベースで進行するよう調整。
+
+## 2026-04-17 (JST)
+- 追加5言語として `tl`（フィリピン語）, `ur`（ウルドゥー語）, `bn`（ベンガル語）, `fa`（ペルシャ語）, `uk`（ウクライナ語）を採用し、`lib/l10n/app_{tl,ur,bn,fa,uk}.arb` を新規追加。
+- 25言語運用へ合わせ、`generate_screenshots.sh` / `generate_screenshots_android.sh` / `verify_screenshots.sh` / `scripts/generate_screenshots_locales_parallel.sh` のロケール一覧を更新。
+- `ios/Runner/Info.plist` の `CFBundleLocalizations` に5言語を追記し、`ios/Runner/{tl,ur,bn,fa,uk}.lproj/InfoPlist.strings` を追加。
+- `.cursor/rules/localization-languages.mdc` と `prompts/flutter_store_release_pronpt.md` を25言語前提へ更新し、翻訳補完コマンド例にも新規5言語を反映。
+- `ios/fastlane/Fastfile` / `android/fastlane/Fastfile` / `scripts/generate_aso_variants.sh` のロケール定義とストア文言定義に新規5言語を追加。
+- `.cursor/rules/localization-languages.mdc` にストアメタデータ品質ルール（`SUBTITLES` / `SHORT_DESCRIPTION_MAP` の30-80文字運用、`generate_metadata_only` 再同期、`--strict-metadata-lengths` 実行）を追記。
+- `prompts/flutter_store_release_pronpt.md` に同ポリシーを追記し、厳格チェック失敗時の修正→再生成フローを明文化。
+- 追加5言語として `ro`（ルーマニア語）, `cs`（チェコ語）, `sv`（スウェーデン語）, `he`（ヘブライ語）, `hu`（ハンガリー語）を採用し、`lib/l10n/app_{ro,cs,sv,he,hu}.arb` を新規追加。
+- 30言語運用へ合わせ、`generate_screenshots.sh` / `generate_screenshots_android.sh` / `verify_screenshots.sh` / `scripts/generate_screenshots_locales_parallel.sh` のロケール一覧を更新。
+- `ios/Runner/Info.plist` の `CFBundleLocalizations` に5言語を追記し、`ios/Runner/{ro,cs,sv,he,hu}.lproj/InfoPlist.strings` を追加。
+- `ios/fastlane/Fastfile` / `android/fastlane/Fastfile` / `scripts/generate_aso_variants.sh` に新規5言語のロケール定義とストア文言を追加。
+- `.cursor/rules/localization-languages.mdc` と `prompts/flutter_store_release_pronpt.md`、`README.md` を30言語前提へ更新。
+- 新規5言語のうち翻訳残が多かった `sv/he/hu` と、残キーがあった `ro` について、機械翻訳 + 手動補正で主要キーと未翻訳警告を解消。
+- `python3 scripts/check_release_quality.py --details-english-matches` で、追加5言語由来の警告が出ないことを確認（既存言語の許容残のみ）。
+- 追加5言語として `el`（ギリシャ語）, `nb`（ノルウェー語）, `da`（デンマーク語）, `fi`（フィンランド語）, `bg`（ブルガリア語）を採用し、`lib/l10n/app_{el,nb,da,fi,bg}.arb` を新規追加。
+- 35言語運用へ合わせ、`Info.plist` / `ios/Runner/*.lproj/InfoPlist.strings` / スクリーンショット関連スクリプト / Fastlaneロケール定義 / ASO生成スクリプト / ルール・プロンプト・README を更新。
+- 追加5言語ARBは機械翻訳で全キーを補完し、プレースホルダ整合を維持したまま反映。
+- `fastlane ios/android generate_metadata_only` と `python3 scripts/check_release_quality.py --strict-metadata-lengths` を実行し、35言語構成でもメタデータ整合と文字数制約を満たすことを確認。
+- `prompts/flutter_store_release_pronpt.md` と `.cursor/rules/localization-languages.mdc` に、`flutter analyze` / widget test / Fastfile構文チェック / strict-metadata-lengths を含むエラーチェック必須手順を追記。
+- 追加5言語として `sr`（セルビア語）, `hr`（クロアチア語）, `sk`（スロバキア語）, `lt`（リトアニア語）, `sl`（スロベニア語）を採用し、`lib/l10n/app_{sr,hr,sk,lt,sl}.arb` を新規追加。
+- 40言語運用へ合わせ、`Info.plist` / `ios/Runner/*.lproj/InfoPlist.strings` / スクリーンショット関連スクリプト / Fastlaneロケール定義 / ASO生成スクリプト / ルール・プロンプト・README を更新。
+- 追加5言語ARBは機械翻訳でほぼ全キーを補完し、残キー（`hr/sk/sr/sl`）を手動補正して英語同一警告を解消。
+- `fastlane ios/android generate_metadata_only` と `python3 scripts/check_release_quality.py --strict-metadata-lengths` を再実行し、40言語構成でもメタデータ整合と文字数制約を満たすことを確認。
+- 全40言語を対象に翻訳漏れ再点検を実施し、`check_release_quality.py --details-english-matches` で検出された英語同一キー（`cs/de/es/fr/id/it/ms/nl/pl/pt/sv/tl/uk`）を手動翻訳で補完。
+- 補完後に `flutter gen-l10n` / `flutter analyze` / `flutter test test/screenshot_catchcopy_layout_test.dart` / `fastlane ios/android generate_metadata_only` / `check_release_quality.py --strict-metadata-lengths` を再実行し、すべて成功を確認。
+- 翻訳自然化の追加対応として、`sr/hr/sk/lt/sl/el/nb/da/fi/bg` の主要導線文言（メニュー名、ダッシュボード、広告ボタン、報酬メッセージ、キャッチコピー）をネイティブ寄りに調整。
+- 自然化後に `check_release_quality.py --details-english-matches` を再実行し、英語同一キーが残っていないことを確認。
+- 多言語での表示自然さを高めるため、`lib/main.dart` の Drawer タイトルを2行許容にし、主要ボタン文言で折り返し表示を有効化。長文言語でもボタン内テキストの欠けや崩れが起きにくいレイアウトに調整。
+- スクリーンショット生成の画質劣化と処理時間を抑えるため、`scripts/flatten_png_alpha.swift` を追加し、PNGのまま白背景でフラット化してアルファチャンネルを除去する処理を実装。
+- `generate_screenshots.sh` / `generate_screenshots_android.sh` は、従来の `PNG→JPG→PNG` をデフォルトで使わず、まず `flatten_png_alpha.swift` を適用する方式へ変更（失敗時のみJPEG経由フォールバック）。
+- `verify_screenshots.sh` に `REQUIRE_NO_ALPHA`（既定 `true`）を追加し、`sips -g hasAlpha` で各PNGのアルファ残存を自動検知して失敗扱いにする検証を追加。
+- 変更後に `bash -n generate_screenshots.sh` / `bash -n generate_screenshots_android.sh` / `bash -n verify_screenshots.sh` / `swiftc -typecheck scripts/flatten_png_alpha.swift` を実行し、構文・型エラーがないことを確認。
+- iOS スクリーンショット並列数の最適値を測るため、`scripts/benchmark_ios_screenshot_parallel.sh` を追加。`groups=2/3/4` などを連続実行し、経過秒を比較して最速設定を自動提示する。
+- スクショ運用ドキュメントを更新し、`prompts/flutter_store_release_pronpt.md` と `.cursor/rules/localization-languages.mdc` にベンチマーク手順（`benchmark_ios_screenshot_parallel.sh`）を追記。
+- スクリーンショット後処理は運用要望に合わせて `PNG→JPG→PNG` 方式へ戻し、`generate_screenshots.sh` / `generate_screenshots_android.sh` で常にJPEG経由でアルファ除去する挙動に統一。
+- 直接フラット化用に追加していた `scripts/flatten_png_alpha.swift` は不要となったため削除。
+- iOSスクリーンショットの安定実行のため、`generate_screenshots.sh` に `SCREENSHOT_TIMEOUT_SECONDS` を追加し、`flutter drive` が一定時間で応答しない場合はタイムアウトして再試行する制御を追加。
+- `generate_screenshots.sh` に `DEVICES_OVERRIDE`（`|` 区切り）を追加し、最小構成（1デバイス/1ロケール）のスモーク実行がしやすいように改善。
+- `USE_PREBUILT_IOS_APP` を既定 `false` にして、通常は `flutter drive` 側ビルドに任せる安定優先モードへ変更（必要時のみ事前ビルドを有効化可能）。
+- 後処理の `wait` で空PIDを拾う不具合を修正し、`LOCALES_OVERRIDE="en-US" DEVICES_OVERRIDE="iPhone 15 Plus" IOS_PARALLEL_DEVICES=1` の実行で `All tests passed` とスクショ3枚生成を確認。
+- 全40言語のiOSスクリーンショット実行テストを直列設定（`IOS_PARALLEL_DEVICES=1`, `DEVICES_OVERRIDE="iPhone 15 Plus"`）で実施し、全ロケールで `All tests passed` を確認。
+- 生成物検証として `screenshots/ios` 配下を確認し、40ロケールすべて存在・各ロケール3枚（合計120枚）のPNGが出力されることを確認。
+- iPad 端末の全40言語テストとして `DEVICES_OVERRIDE="iPad Pro (12.9-inch) (6th generation)"` で直列実行を実施し、全ロケールで `All tests passed` を確認。
+- 生成物検証として、各ロケールで `iPad_Pro__12.9-inch___6th_generation___*.png` が3枚ずつ存在し、合計120枚が出力されることを確認。
+- iOS スクリーンショット運用を「iPhone + iPad を同一実行で取得」に統一するため、`generate_screenshots.sh` に `IOS_DEVICE_SET`（`both`/`iphone`/`ipad`）を追加し、既定を `both` に設定。
+- `prompts/flutter_store_release_pronpt.md` と `.cursor/rules/localization-languages.mdc` に、iOSスクショは iPhone+iPad 同時取得を基本とする方針を追記。
+- テンプレート内の命名整理として、`prompts/flutter_store_release_pronpt.md` を `prompts/flutter_store_release_prompt.md` へ改名し、`README.md` の参照先を更新。
+- ワークスペース整理として、ルートの `.DS_Store` を削除。
+- iOS申請向けに `ios/fastlane/Fastfile` の `deliver` へ `app_review_information` を追加。連絡先は `Sakamoto Yui / +81-80-8491-1749 / sai.developer31@gmail.com` を共通使用し、メモなし・デモアカウントなし（`demo_user`/`demo_password` 空）で設定。
+- `ruby -c ios/fastlane/Fastfile` で構文チェックを実行し、`Syntax OK` を確認。
+- 多言語を45言語へ拡張するため、追加5言語として `ca`（Català）, `eu`（Euskara）, `gl`（Galego）, `et`（Eesti）, `lv`（Latviešu）を採用し、`lib/l10n/app_{ca,eu,gl,et,lv}.arb` を追加。
+- `flutter gen-l10n` を再実行し、`lib/l10n/app_localizations*.dart` の対応ロケールに新規5言語を反映。
+- `ios/Runner/Info.plist` の `CFBundleLocalizations` に `ca/eu/gl/et/lv` を追加し、`ios/Runner/{ca,eu,gl,et,lv}.lproj/InfoPlist.strings` を新規作成。
+- スクリーンショット系ロケール定義（`generate_screenshots.sh` / `generate_screenshots_android.sh` / `scripts/generate_screenshots_locales_parallel.sh` / `verify_screenshots.sh`）へ新規5言語を追加。
+- ストアメタデータ関連として `ios/fastlane/Fastfile` / `android/fastlane/Fastfile` / `scripts/generate_aso_variants.sh` のロケール定義と文言定義へ新規5言語を追加し、`fastlane ios/android generate_metadata_only` で再生成を確認。
+- ルール・ドキュメントを更新し、`prompts/flutter_store_release_prompt.md` / `.cursor/rules/localization-languages.mdc` / `README.md` / `scripts/release_preflight.sh` の対応言語・翻訳補完コマンド例を45言語前提に更新。
+- 検証として `ruby -c ios/fastlane/Fastfile` / `ruby -c android/fastlane/Fastfile` / `flutter analyze` / `flutter test test/screenshot_catchcopy_layout_test.dart` / `python3 scripts/check_release_quality.py --strict-metadata-lengths` を実行し、エラーなしを確認（英語同一キーの警告のみ）。
+- 新規追加5言語の英語同一キー警告を解消するため、`app_ca.arb` / `app_et.arb` / `app_gl.arb` / `app_lv.arb` の残キー（`memo` / `totalCount` / `recAppPimoTitle` / `categorySports`）を自然な訳に手動補正。
+- 補正後に `flutter gen-l10n` と `python3 scripts/check_release_quality.py --strict-metadata-lengths` を再実行し、`OK: release quality checks passed` を確認。
+- 追加5言語として `af`（Afrikaans）, `sq`（Albanian）, `mk`（Macedonian）, `kk`（Kazakh）, `uz`（Uzbek）を採用し、`lib/l10n/app_{af,sq,mk,kk,uz}.arb` を新規追加。
+- 50言語運用へ合わせ、`generate_screenshots.sh` / `generate_screenshots_android.sh` / `scripts/generate_screenshots_locales_parallel.sh` / `verify_screenshots.sh` のロケール一覧を更新。
+- `ios/Runner/Info.plist` の `CFBundleLocalizations` に5言語を追記し、`ios/Runner/{af,sq,mk,kk,uz}.lproj/InfoPlist.strings` を追加。
+- `ios/fastlane/Fastfile` / `android/fastlane/Fastfile` / `scripts/generate_aso_variants.sh` のロケール定義とメタデータ文言を50言語へ拡張。
+- `prompts/flutter_store_release_prompt.md` / `.cursor/rules/localization-languages.mdc` / `README.md` / `scripts/release_preflight.sh` を50言語前提へ更新。
+- 新規5言語ARBは自動翻訳で主要キーを埋め、残っていた英語同一キー（`app_af.arb` の `memo`、`app_sq.arb` の `memo` / `contactMail`）を手動補正。
+- 検証として `flutter gen-l10n` / `ruby -c ios/fastlane/Fastfile` / `ruby -c android/fastlane/Fastfile` / `fastlane ios generate_metadata_only` / `fastlane android generate_metadata_only` / `flutter analyze` / `flutter test test/screenshot_catchcopy_layout_test.dart` / `python3 scripts/check_release_quality.py --strict-metadata-lengths` を実行し、エラーなしを確認。
+- フランス配信時の暗号化申告対応として、`scripts/generate_france_encryption_declaration.py` を追加し、`docs/france_encryption_declaration_draft.md` と `docs/france_encryption_declaration_draft.pdf` を自動生成できるようにした。
+- `ios/fastlane/Fastfile` の `upload_new` / `upload_update` で上記スクリプトを申請開始時に実行するよう組み込み、Bundle ID・審査連絡先・JST生成日時を自動反映する運用へ更新。
+- `README.md` にフランス向け暗号化申告ドラフトの自動生成仕様を追記。
+- 暗号化ポリシーを明確化するため、`prompts/flutter_store_release_prompt.md`・`.cursor/rules/new-app-development.mdc`・`.cursor/rules/store-metadata-automation.mdc` に「Apple/OS/SDK標準のみ利用・自作アルゴリズム禁止・外部特殊暗号ライブラリ禁止」を追記。
+- フランス向け暗号化申告ドラフトの自動作成機能を廃止し、`ios/fastlane/Fastfile` から生成呼び出しを削除、`scripts/generate_france_encryption_declaration.py` と生成済み書類（`docs/france_encryption_declaration_draft.md/.pdf`）を削除。
+- `prompts/flutter_store_release_prompt.md` の依頼フォーマットへ暗号化ポリシー確認項目を追加し、依頼時点で「標準暗号のみ利用」を明示確認できるようにした。
+- `ios/fastlane/Fastfile` に `ensure_app_store_app_exists!` を追加し、`upload_new` / `upload_update` 実行時に App Store Connect 上で `APP_IDENTIFIER` が未作成なら自動新規作成するよう改善。
+- Android申請の既定運用を無効化するため、`upload_stores_all.sh` を `--with-android` 明示指定時のみ Google Play 申請を実行する仕様に変更し、既定は iOS 申請のみへ変更。
+- `generate_screenshots_all.sh` と `verify_screenshots.sh` にオプションを追加し、既定では iOS スクリーンショットのみ撮影・検証、`--with-android` 指定時のみ Android を含めるよう変更。
+- ルール/プロンプト/README（`prompts/flutter_store_release_prompt.md`、`.cursor/rules/new-app-development.mdc`、`.cursor/rules/store-metadata-automation.mdc`、`README.md`）を更新し、「Android は明示指示時のみ申請」の運用方針を明文化。
+- `scripts/release_preflight.sh` も同方針に合わせ、既定 iOS のまま `--with-android` 指定時のみ Android チェック/メタデータ生成を行うように変更（`android`/`all` 引数は互換維持）。
+- ストア提出時の失敗を減らすため、`ios/fastlane/Fastfile` と `android/fastlane/Fastfile` にメタデータ長さの自動最適化（文字数上限超過時の自動トリム）を追加。
+- `upload_stores_all.sh` / `generate_screenshots_all.sh` / `verify_screenshots.sh` / `scripts/release_preflight.sh` / `scripts/check_android_fastlane_env.sh` の引数解析重複を整理するため、`scripts/lib/release_flags.sh` を追加し、フラグ解析処理を共通化。
+- 実行ログ文言の統一と可読性向上のため、`scripts/lib/release_messages.sh` を追加し、主要リリース系スクリプトの `echo` を `msg_info/msg_step/msg_warn/msg_error/msg_success/msg_done` へ置換。
+- 終了コードを整理するため `scripts/lib/release_exit_codes.sh` を追加し、入力エラー（`2`）と実行時エラー（`1`）の使い分けを導入。あわせて共通フラグ解析が不正引数時に必ず停止するようエラーハンドリングを修正。
+- `README.md` にリリース系スクリプトの終了コード仕様（`0=成功 / 1=実行時エラー / 2=引数エラー`）を追記し、CI 連携時の判定基準を明文化。
+- iOS スクショ高速化のため、`generate_screenshots.sh` の `IOS_PARALLEL_DEVICES` 既定を変更（未指定時は `DEVICES` の台数＝`both` なら iPhone と iPad を同時実行）。不安定時は従来どおり `IOS_PARALLEL_DEVICES=1` で直列可能。`README.md` / `prompts/flutter_store_release_prompt.md` / `.cursor/rules/localization-languages.mdc` を整合更新。
+- 起動時広告（App Open）を廃止し、`lib/features/home/presentation/home_page.dart` から App Open のロード/表示処理を削除。`lib/core/ads/app_open_ad_manager.dart` を削除し、全画面広告ゲートは `lib/core/ads/full_screen_ad_gate.dart` へ分離。
+- ルールと手順書を起動時広告なし運用へ更新（`.cursor/rules/app-open-ad-behavior.mdc`、`prompts/flutter_store_release_prompt.md`、`README.md`）。
+- ストアアップロードの `new` / `update` 分岐を統合し、iOS/Android とも `upload_all` レーンで常に全メタデータを更新する運用へ変更。`upload_stores_all.sh` は `FASTLANE_INCLUDE_SCREENSHOTS` でスクリーンショット更新有無のみ切り替える設計に整理し、`new` / `update` は互換エイリアスとして維持。

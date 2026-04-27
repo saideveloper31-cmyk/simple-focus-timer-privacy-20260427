@@ -1,0 +1,64 @@
+{
+  "@@locale": "lt",
+  "menuHowToUse": "Kaip vartoti",
+  "menuRecommendedApps": "Rekomenduojamos programos",
+  "cancel": "Atšaukti",
+  "howToUse1Title": "1. Pridėkite pasiekimą",
+  "howToUse1Desc": "Įrašykite, ką pasiekėte arba kas jus nudžiugino, naudodami mygtuką „+“, esantį apatiniame dešiniajame viršutinio ekrano kampe.\nGalite pasirinkti pavadinimą, datą, atmintinę, taip pat nuotrauką ir trofėjaus spalvą bei formą.",
+  "howToUse2Title": "2. Pertvarkykite trofėjus",
+  "howToUse2Desc": "Lentynoje rodomus trofėjus galite perkelti į bet kurią vietą, „ilgai paspausdami“ ir „vilkdami“ juos.\nTaip pat galite rūšiuoti juos visus iš karto iš „Rūšiuoti“ ekrano viršuje, dešinėje.",
+  "howToUse3Title": "3. Bendrinti SNS",
+  "howToUse3Desc": "Palieskite papuoštą trofėjų, kad atidarytumėte išsamios informacijos ekraną ir bendrintumėte jį 👍 (anksčiau Twitter), LINE ir kt.\nTaip pat galite išsaugoti ir bendrinti visą lentyną kaip vaizdą naudodami fotoaparato piktogramą viršutinio ekrano viršuje, dešinėje.",
+  "howToUse4Title": "4. Tinkinkite kategorijas",
+  "howToUse4Desc": "Galite sukurti savo originalias kategorijas spustelėję mygtuką „Redaguoti“, esantį „Kategorija“ trofėjų pridėjimo ekrane.\nPasirinkite mėgstamas piktogramas ir spalvas ir mėgaukitės tvarkymu!",
+  "categoryWork": "Darbas",
+  "categoryPrivate": "Privatus",
+  "skip": "Pristabdyti",
+  "next": "Pradėti",
+  "appPromoOpenError": "Nepavyko atidaryti parduotuvės puslapio.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Paprastas susikaupimo laikmatis",
+  "notificationFinishedToBreakBody": "Padarykime pertrauką.",
+  "notificationFinishedToFocusBody": "Pradėkime kitą susikaupimo sesiją.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Paprastas susikaupimo laikmatis"
+}

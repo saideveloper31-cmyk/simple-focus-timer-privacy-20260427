@@ -1,0 +1,64 @@
+{
+  "@@locale": "es",
+  "menuHowToUse": "Cómo utilizar",
+  "menuRecommendedApps": "Apps recomendadas",
+  "cancel": "Cancelar",
+  "howToUse1Title": "1. Añadir un logro",
+  "howToUse1Desc": "Registra lo que has logrado usando el botón '+' en la parte inferior derecha.\nPuedes elegir el título, la fecha, una nota, una foto y el color y la forma del trofeo.",
+  "howToUse2Title": "2. Reorganizar trofeos",
+  "howToUse2Desc": "Puedes mover los trofeos en el estante manteniendo pulsado y arrastrándolos.\nTambién puedes ordenarlos desde 'Ordenar' en la parte superior derecha.",
+  "howToUse3Title": "3. Compartir en redes sociales",
+  "howToUse3Desc": "Toca un trofeo para abrir la pantalla de detalles y compartirlo en 𝕏, LINE, etc.\nTambién puedes guardar y compartir todo el estante como imagen desde el icono de la cámara.",
+  "howToUse4Title": "4. Personalizar categorías",
+  "howToUse4Desc": "Puedes crear tus propias categorías desde el botón 'Editar' en 'Categoría' al añadir un trofeo.\n¡Elige tus iconos y colores favoritos y diviértete organizando!",
+  "categoryWork": "Trabajo",
+  "categoryPrivate": "Privado",
+  "skip": "Pausar",
+  "next": "Iniciar",
+  "appPromoOpenError": "No se pudo abrir la página de la tienda.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Temporizador de Enfoque Simple",
+  "notificationFinishedToBreakBody": "Tomemos un descanso.",
+  "notificationFinishedToFocusBody": "Comencemos la siguiente sesión de enfoque.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Temporizador de Enfoque Simple"
+}

@@ -1,0 +1,64 @@
+{
+  "@@locale": "ja",
+  "menuHowToUse": "使い方",
+  "menuSettings": "設定",
+  "menuRecommendedApps": "おすすめアプリ",
+  "cancel": "キャンセル",
+  "howToUse1Title": "1. 集中モードを選ぶ",
+  "howToUse1Desc": "タイマー上部の切替で「仕事（集中）」と「プライベート（休憩）」を選択します。\n選択したモードに応じて時間が自動で設定されます。",
+  "howToUse2Title": "2. タイマーを開始する",
+  "howToUse2Desc": "再生ボタンを押すとカウントダウンが始まります。\n進捗バーで現在のセッション進行を確認できます。",
+  "howToUse3Title": "3. 一時停止・再開する",
+  "howToUse3Desc": "途中で中断したいときは一時停止し、再度押して再開できます。\n短い離席や割り込みにも柔軟に対応できます。",
+  "howToUse4Title": "4. リセットして次セットへ",
+  "howToUse4Desc": "リセットボタンで現在モードを初期時間に戻せます。\n1セット終了後はモードを切り替えて集中と休憩を繰り返しましょう。",
+  "categoryWork": "仕事",
+  "categoryPrivate": "プライベート",
+  "skip": "中断",
+  "next": "開始",
+  "appPromoOpenError": "ストアのページを開けませんでした。",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "settingsTitle": "設定",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "集中時間: {minutes}分",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "休憩時間: {minutes}分",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "通知を有効化",
+  "settingsEnableBackground": "バックグラウンド継続",
+  "settingsEnableAmbientSound": "環境音",
+  "settingsHourglassAppearance": "砂時計の見た目",
+  "settingsHourglassClassic": "クラシック",
+  "settingsHourglassModern": "モダン",
+  "settingsTimerAppearance": "タイマーの見た目",
+  "settingsTimerDigital": "デジタル",
+  "settingsTimerRing": "リング",
+  "notificationRunningFocusTitle": "集中中",
+  "notificationRunningBreakTitle": "休憩中",
+  "notificationRunningBody": "残り {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "シンプル集中タイマー",
+  "notificationFinishedToBreakBody": "休憩を始めましょう。",
+  "notificationFinishedToFocusBody": "次の集中を始めましょう。",
+  "appTitle": "シンプル集中タイマー"
+}

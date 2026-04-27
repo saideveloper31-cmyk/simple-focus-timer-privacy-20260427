@@ -1,0 +1,64 @@
+{
+  "@@locale": "sq",
+  "menuHowToUse": "Si të përdorni",
+  "menuRecommendedApps": "Aplikacionet e rekomanduara",
+  "cancel": "Anulo",
+  "howToUse1Title": "1. Shtoni një arritje",
+  "howToUse1Desc": "Regjistroni atë që keni arritur ose çfarë ju ka bërë të lumtur duke përdorur butonin '+' në fund të djathtë të ekranit të sipërm.\nJu mund të zgjidhni titullin, datën, shënimin, si dhe një foto dhe ngjyrën dhe formën e trofeut.",
+  "howToUse2Title": "2. Riorganizoni trofetë",
+  "howToUse2Desc": "Ju mund t'i zhvendosni trofetë e shfaqur në raft në çdo pozicion duke 'shtypur gjatë' dhe 'zvarritur' ato.\nJu gjithashtu mund t'i renditni të gjitha në të njëjtën kohë nga 'Sort' në krye të djathtë të ekranit.",
+  "howToUse3Title": "3. Ndani në SNS",
+  "howToUse3Desc": "Prekni një trofe të dekoruar për të hapur ekranin e detajeve dhe për ta shpërndarë atë në 𝕏 (dikur Twitter), LINE, etj.\nJu gjithashtu mund të ruani dhe ndani të gjithë raftin si imazh nga ikona e kamerës në krye të djathtë të ekranit të sipërm.",
+  "howToUse4Title": "4. Personalizo kategoritë",
+  "howToUse4Desc": "Ju mund të krijoni kategoritë tuaja origjinale nga butoni 'Ndrysho' në 'Kategori' në ekranin e shtimit të trofeut.\nZgjidhni ikonat dhe ngjyrat tuaja të preferuara dhe shijoni organizimin!",
+  "categoryWork": "Puna",
+  "categoryPrivate": "Privat",
+  "skip": "Pauzo",
+  "next": "Fillo",
+  "appPromoOpenError": "Faqja e dyqanit nuk mund të hapej.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Kohëmatës i thjeshtë për fokus",
+  "notificationFinishedToBreakBody": "Le të bëjmë një pushim.",
+  "notificationFinishedToFocusBody": "Le të nisim seancën tjetër të fokusit.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Kohëmatës i thjeshtë për fokus"
+}

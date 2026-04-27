@@ -1,0 +1,64 @@
+{
+  "@@locale": "ru",
+  "menuHowToUse": "Как использовать",
+  "menuRecommendedApps": "Рекомендуемые приложения",
+  "cancel": "Отмена",
+  "howToUse1Title": "1. Добавить достижение",
+  "howToUse1Desc": "Запишите, чего вы достигли или что вас порадовало, используя кнопку «+» в правом нижнем углу верхнего экрана.\nВы можете выбрать название, дату, памятку, а также фотографию, цвет и форму трофея.",
+  "howToUse2Title": "2. Переставить трофеи",
+  "howToUse2Desc": "Вы можете переместить трофеи, отображаемые на полке, в любое положение, «длительно нажимая» и «перетаскивая» их.\nВы также можете отсортировать их все сразу с помощью «Сортировать» в правом верхнем углу экрана.",
+  "howToUse3Title": "3. Поделиться в социальных сетях",
+  "howToUse3Desc": "Коснитесь украшенного трофея, чтобы открыть экран подробностей и поделиться им в 𝕏 (ранее Twitter), LINE и т. д.\nВы также можете сохранить и поделиться всей полкой в виде изображения с помощью значка камеры в правом верхнем углу главного экрана.",
+  "howToUse4Title": "4. Настройте категории",
+  "howToUse4Desc": "Вы можете создать свои собственные оригинальные категории, нажав кнопку «Изменить» в разделе «Категория» на экране добавления трофеев.\nВыберите свои любимые значки и цвета и наслаждайтесь организацией!",
+  "categoryWork": "Работа",
+  "categoryPrivate": "Частный",
+  "skip": "Пауза",
+  "next": "Начать",
+  "appPromoOpenError": "Не удалось открыть страницу магазина.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Простой таймер фокуса",
+  "notificationFinishedToBreakBody": "Давайте сделаем перерыв.",
+  "notificationFinishedToFocusBody": "Давайте начнем следующую сессию концентрации.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Простой таймер фокуса"
+}

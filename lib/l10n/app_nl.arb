@@ -1,0 +1,64 @@
+{
+  "@@locale": "nl",
+  "menuHowToUse": "Gebruiksaanwijzing",
+  "menuRecommendedApps": "Aanbevolen apps",
+  "cancel": "Annuleren",
+  "howToUse1Title": "1. Voeg een prestatie toe",
+  "howToUse1Desc": "Leg vast wat je hebt bereikt of waar je blij van werd met de '+' knop rechtsonder in het bovenste scherm.\nJe kunt de titel, datum, memo, maar ook een foto en de kleur en vorm van de trofee kiezen.",
+  "howToUse2Title": "2. Herschik trofeeën",
+  "howToUse2Desc": "Je kunt de trofeeën die op de plank worden weergegeven naar elke gewenste positie verplaatsen door ze 'lang ingedrukt te houden' en te 'slepen'.\nJe kunt ze ook allemaal in één keer sorteren via 'Sorteren' rechtsboven in het scherm.",
+  "howToUse3Title": "3. Deel op SNS",
+  "howToUse3Desc": "Tik op een versierde trofee om het detailscherm te openen en deze te delen op 𝕏 (voorheen Twitter), LINE, enz.\nJe kunt de hele plank ook als afbeelding opslaan en delen via het camerapictogram rechtsboven in het bovenste scherm.",
+  "howToUse4Title": "4. Categorieën aanpassen",
+  "howToUse4Desc": "Je kunt je eigen originele categorieën maken via de knop 'Bewerken' in 'Categorie' op het scherm voor het toevoegen van trofeeën.\nKies je favoriete pictogrammen en kleuren en geniet van het organiseren!",
+  "categoryWork": "Werk",
+  "categoryPrivate": "Privé",
+  "skip": "Pauzeren",
+  "next": "Start",
+  "appPromoOpenError": "Kon de winkelpagina niet openen.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Eenvoudige Focus Timer",
+  "notificationFinishedToBreakBody": "Laten we even pauzeren.",
+  "notificationFinishedToFocusBody": "Laten we de volgende focussessie starten.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Eenvoudige Focus Timer"
+}

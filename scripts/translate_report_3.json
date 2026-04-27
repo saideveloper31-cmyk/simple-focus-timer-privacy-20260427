@@ -1,0 +1,11 @@
+{
+  "vi": {
+    "failed": [],
+    "skipped": [
+      {
+        "key": "shareTrophyText",
+        "reason": "placeholder_mismatch expected=['date', 'memo', 'title', 'type'] got=['date', 'title', 'type']"
+      }
+    ]
+  }
+}

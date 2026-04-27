@@ -1,0 +1,64 @@
+{
+  "@@locale": "de",
+  "skip": "Pausieren",
+  "next": "Starten",
+  "cancel": "Abbrechen",
+  "menuRecommendedApps": "Empfohlene Apps",
+  "menuHowToUse": "Anleitung",
+  "howToUse1Title": "1. Einen Erfolg hinzufügen",
+  "howToUse1Desc": "Halten Sie fest, was Sie erreicht haben oder was Sie glücklich gemacht hat, indem Sie die '+'-Taste unten rechts auf dem Startbildschirm verwenden.\nSie können den Titel, das Datum, eine Notiz sowie ein Foto und die Farbe und Form der Trophäe auswählen.",
+  "howToUse2Title": "2. Trophäen neu anordnen",
+  "howToUse2Desc": "Sie können Trophäen im Regal verschieben, indem Sie sie 'lange drücken' und 'ziehen'.\nSie können sie auch alle auf einmal über 'Sortieren' oben rechts auf dem Bildschirm sortieren.",
+  "howToUse3Title": "3. Auf SNS teilen",
+  "howToUse3Desc": "Tippen Sie auf eine dekorierte Trophäe, um den Detailbildschirm zu öffnen und sie auf 𝕏 (ehemals Twitter), LINE usw. zu teilen.\nSie können das gesamte Regal auch als Bild über das Kamerasymbol oben rechts auf dem Startbildschirm speichern und teilen.",
+  "howToUse4Title": "4. Kategorien anpassen",
+  "howToUse4Desc": "Sie können über die Schaltfläche 'Bearbeiten' unter 'Kategorie' im Bildschirm zum Hinzufügen von Trophäen Ihre eigenen Originalkategorien erstellen.\nWählen Sie Ihre Lieblingssymbole und -farben und viel Spaß beim Organisieren!",
+  "categoryWork": "Arbeit",
+  "categoryPrivate": "Privat",
+  "appPromoOpenError": "Die Store-Seite konnte nicht geöffnet werden.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Einfacher Fokus-Timer",
+  "notificationFinishedToBreakBody": "Lass uns eine Pause machen.",
+  "notificationFinishedToFocusBody": "Lass uns die nächste Fokus-Session starten.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Einfacher Fokus-Timer"
+}

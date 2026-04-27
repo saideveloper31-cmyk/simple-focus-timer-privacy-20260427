@@ -1,0 +1,64 @@
+{
+  "@@locale": "ko",
+  "menuHowToUse": "사용 방법",
+  "menuRecommendedApps": "추천 앱",
+  "cancel": "취소",
+  "howToUse1Title": "1. 달성 추가하기",
+  "howToUse1Desc": "홈 화면 우측 하단의 '+' 버튼을 통해 달성한 일이나 기뻤던 일을 기록하세요.\n제목, 날짜, 메모는 물론 사진과 트로피의 색상, 모양도 선택할 수 있습니다.",
+  "howToUse2Title": "2. 트로피 재정렬",
+  "howToUse2Desc": "선반에 있는 트로피를 '길게 누르고' '드래그'하여 원하는 위치로 이동할 수 있습니다.\n화면 우측 상단의 '정렬'에서 한 번에 정렬할 수도 있습니다.",
+  "howToUse3Title": "3. SNS에 공유하기",
+  "howToUse3Desc": "장식된 트로피를 탭하여 상세 화면을 열고 𝕏(이전 Twitter), LINE 등에 공유할 수 있습니다.\n또한 홈 화면 우측 상단의 카메라 아이콘을 통해 선반 전체를 이미지로 저장하거나 공유할 수 있습니다.",
+  "howToUse4Title": "4. 카테고리 맞춤 설정",
+  "howToUse4Desc": "트로피 추가 화면의 '카테고리'에 있는 '편집' 버튼에서 자신만의 오리지널 카테고리를 만들 수 있습니다.\n좋아하는 아이콘과 색상을 선택해 보세요!",
+  "categoryWork": "업무",
+  "categoryPrivate": "개인",
+  "skip": "일시정지",
+  "next": "시작",
+  "appPromoOpenError": "스토어 페이지를 열 수 없습니다.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "심플 집중 타이머",
+  "notificationFinishedToBreakBody": "잠시 쉬어가세요.",
+  "notificationFinishedToFocusBody": "다음 집중 세션을 시작하세요.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "심플 집중 타이머"
+}

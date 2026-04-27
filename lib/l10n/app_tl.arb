@@ -1,0 +1,64 @@
+{
+  "@@locale": "tl",
+  "menuHowToUse": "Paano gamitin",
+  "menuRecommendedApps": "Mga Inirerekomendang App",
+  "cancel": "Kanselahin",
+  "howToUse1Title": "1. Magdagdag ng tagumpay",
+  "howToUse1Desc": "Itala kung ano ang iyong nakamit o kung ano ang nakapagpasaya sa iyo gamit ang '+' na button sa kanang ibaba ng tuktok na screen.\nMaaari mong piliin ang pamagat, petsa, memo, pati na rin ang isang larawan at ang kulay at hugis ng tropeo.",
+  "howToUse2Title": "2. Muling ayusin ang mga tropeo",
+  "howToUse2Desc": "Maaari mong ilipat ang mga tropeo na ipinapakita sa istante sa anumang posisyon sa pamamagitan ng 'pagpindot nang matagal' at 'pag-drag' sa kanila.\nMaaari mo ring pag-uri-uriin silang lahat nang sabay-sabay mula sa 'Pagbukud-bukurin' sa kanang tuktok ng screen.",
+  "howToUse3Title": "3. Ibahagi sa SNS",
+  "howToUse3Desc": "I-tap ang isang pinalamutian na tropeo upang buksan ang screen ng mga detalye at ibahagi ito sa 𝕏 (dating Twitter), LINE, atbp.\nMaaari mo ring i-save at ibahagi ang buong shelf bilang isang imahe mula sa icon ng camera sa kanang tuktok ng screen sa itaas.",
+  "howToUse4Title": "4. I-customize ang mga kategorya",
+  "howToUse4Desc": "Maaari kang lumikha ng iyong sariling mga orihinal na kategorya mula sa pindutang 'I-edit' sa 'Kategorya' sa screen ng pagdaragdag ng tropeo.\nPiliin ang iyong mga paboritong icon at kulay at magsaya sa pag-aayos!",
+  "categoryWork": "Trabaho",
+  "categoryPrivate": "Pribado",
+  "skip": "I-pause",
+  "next": "Simulan",
+  "appPromoOpenError": "Hindi mabuksan ang store page.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Simpleng Focus Timer",
+  "notificationFinishedToBreakBody": "Magpahinga muna tayo.",
+  "notificationFinishedToFocusBody": "Simulan natin ang susunod na focus session.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Simpleng Focus Timer"
+}

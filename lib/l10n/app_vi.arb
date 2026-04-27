@@ -1,0 +1,64 @@
+{
+  "@@locale": "vi",
+  "menuHowToUse": "Cách sử dụng",
+  "menuRecommendedApps": "Ứng dụng được đề xuất",
+  "cancel": "Hủy bỏ",
+  "howToUse1Title": "1. Thêm thành tích",
+  "howToUse1Desc": "Ghi lại những gì bạn đã đạt được hoặc điều khiến bạn hài lòng bằng cách sử dụng nút '+' ở dưới cùng bên phải của màn hình trên cùng.\nBạn có thể chọn tiêu đề, ngày tháng, bản ghi nhớ cũng như ảnh cũng như màu sắc và hình dạng của chiếc cúp.",
+  "howToUse2Title": "2. Sắp xếp lại cúp",
+  "howToUse2Desc": "Bạn có thể di chuyển các danh hiệu trưng bày trên kệ tới bất kỳ vị trí nào bằng cách “nhấn và kéo” chúng.\nBạn cũng có thể sắp xếp tất cả chúng cùng một lúc từ 'Sắp xếp' ở phía trên bên phải màn hình.",
+  "howToUse3Title": "3. Chia sẻ trên SNS",
+  "howToUse3Desc": "Nhấn vào chiếc cúp được trang trí để mở màn hình chi tiết và chia sẻ nó trên 𝕏 (trước đây là Twitter), LINE, v.v.\nBạn cũng có thể lưu và chia sẻ toàn bộ kệ dưới dạng hình ảnh từ biểu tượng camera ở phía trên bên phải màn hình trên cùng.",
+  "howToUse4Title": "4. Tùy chỉnh danh mục",
+  "howToUse4Desc": "Bạn có thể tạo các danh mục ban đầu của riêng mình từ nút 'Chỉnh sửa' trong 'Danh mục' trên màn hình thêm cúp.\nChọn biểu tượng và màu sắc yêu thích của bạn và tận hưởng việc sắp xếp!",
+  "categoryWork": "Công việc",
+  "categoryPrivate": "Riêng tư",
+  "skip": "Tạm dừng",
+  "next": "Bắt đầu",
+  "appPromoOpenError": "Không thể mở trang cửa hàng.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Hẹn giờ tập trung đơn giản",
+  "notificationFinishedToBreakBody": "Hãy nghỉ ngơi một chút.",
+  "notificationFinishedToFocusBody": "Hãy bắt đầu phiên tập trung tiếp theo.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Hẹn giờ tập trung đơn giản"
+}

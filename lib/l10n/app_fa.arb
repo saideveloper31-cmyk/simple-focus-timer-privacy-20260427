@@ -1,0 +1,64 @@
+{
+  "@@locale": "fa",
+  "menuHowToUse": "نحوه استفاده",
+  "menuRecommendedApps": "برنامه‌های پیشنهادی",
+  "cancel": "لغو کنید",
+  "howToUse1Title": "1. یک دستاورد اضافه کنید",
+  "howToUse1Desc": "با استفاده از دکمه '+' در سمت راست پایین صفحه بالا، آنچه را که به دست آورده اید یا آنچه شما را خوشحال کرده است، ضبط کنید.\nشما می توانید عنوان، تاریخ، یادداشت و همچنین یک عکس و رنگ و شکل جایزه را انتخاب کنید.",
+  "howToUse2Title": "2. مرتب سازی مجدد غنائم",
+  "howToUse2Desc": "می توانید غنائم نمایش داده شده در قفسه را با \"فشار طولانی\" و \"کشیدن\" آنها به هر موقعیتی منتقل کنید.\nهمچنین می‌توانید همه آنها را به یکباره از «مرتب‌سازی» در سمت راست بالای صفحه مرتب کنید.",
+  "howToUse3Title": "۳. اشتراک‌گذاری در شبکه‌های اجتماعی",
+  "howToUse3Desc": "روی یک جایزه تزئین شده ضربه بزنید تا صفحه جزئیات باز شود و آن را در 𝕏 (تویتر سابق)، LINE و غیره به اشتراک بگذارید.\nهمچنین می‌توانید کل قفسه را به‌عنوان تصویر از نماد دوربین در سمت راست بالای صفحه‌نمایش ذخیره کرده و به اشتراک بگذارید.",
+  "howToUse4Title": "4. دسته ها را سفارشی کنید",
+  "howToUse4Desc": "می‌توانید دسته‌های اصلی خود را از دکمه «ویرایش» در «دسته» در صفحه افزودن جایزه ایجاد کنید.\nنمادها و رنگ های مورد علاقه خود را انتخاب کنید و از سازماندهی لذت ببرید!",
+  "categoryWork": "کار کنید",
+  "categoryPrivate": "خصوصی",
+  "skip": "مکث",
+  "next": "شروع",
+  "appPromoOpenError": "صفحه فروشگاه باز نشد.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "تایمر تمرکز ساده",
+  "notificationFinishedToBreakBody": "بیایید کمی استراحت کنیم.",
+  "notificationFinishedToFocusBody": "بیایید جلسه تمرکز بعدی را شروع کنیم.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "تایمر تمرکز ساده"
+}

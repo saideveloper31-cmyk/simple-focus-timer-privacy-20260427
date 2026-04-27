@@ -1,0 +1,64 @@
+{
+  "@@locale": "sl",
+  "menuHowToUse": "Kako uporabljati",
+  "menuRecommendedApps": "Priporočene aplikacije",
+  "cancel": "Prekliči",
+  "howToUse1Title": "1. Dodajte dosežek",
+  "howToUse1Desc": "Zabeležite, kaj ste dosegli ali kaj vas je osrečilo z uporabo gumba '+' v spodnjem desnem kotu zgornjega zaslona.\nIzberete lahko naslov, datum, opombo, pa tudi fotografijo ter barvo in obliko trofeje.",
+  "howToUse2Title": "2. Prerazporedite trofeje",
+  "howToUse2Desc": "Trofeje, ki so prikazane na polici, lahko premaknete na kateri koli položaj z \"dolgim ​​pritiskom\" in \"vlečenjem\".\nPrav tako jih lahko razvrstite vse hkrati z možnostjo »Razvrsti« v zgornjem desnem kotu zaslona.",
+  "howToUse3Title": "3. Delite na SNS",
+  "howToUse3Desc": "Dotaknite se okrašene trofeje, da odprete zaslon s podrobnostmi in jo delite na 𝕏 (prej Twitter), LINE itd.\nPrav tako lahko shranite in delite celotno polico kot sliko z ikone kamere v zgornjem desnem kotu zgornjega zaslona.",
+  "howToUse4Title": "4. Prilagodite kategorije",
+  "howToUse4Desc": "Svoje izvirne kategorije lahko ustvarite z gumbom 'Uredi' v 'Kategorija' na zaslonu za dodajanje trofeje.\nIzberite svoje najljubše ikone in barve ter uživajte v organiziranju!",
+  "categoryWork": "delo",
+  "categoryPrivate": "Zasebno",
+  "skip": "Premor",
+  "next": "Začni",
+  "appPromoOpenError": "Strani trgovine ni bilo mogoče odpreti.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Preprost časovnik osredotočenosti",
+  "notificationFinishedToBreakBody": "Vzemimo kratek odmor.",
+  "notificationFinishedToFocusBody": "Začnimo naslednjo sejo osredotočenosti.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Preprost časovnik osredotočenosti"
+}

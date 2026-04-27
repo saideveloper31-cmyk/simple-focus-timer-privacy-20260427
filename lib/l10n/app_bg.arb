@@ -1,0 +1,64 @@
+{
+  "@@locale": "bg",
+  "menuHowToUse": "Как да използвате",
+  "menuRecommendedApps": "Препоръчани приложения",
+  "cancel": "Отказ",
+  "howToUse1Title": "1. Добавете постижение",
+  "howToUse1Desc": "Запишете какво сте постигнали или какво ви е направило щастливи, като използвате бутона „+“ в долния десен ъгъл на горния екран.\nМожете да изберете заглавие, дата, бележка, както и снимка, както и цвета и формата на трофея.",
+  "howToUse2Title": "2. Пренаредете трофеите",
+  "howToUse2Desc": "Можете да местите трофеите, показани на рафта, на всяка позиция, като ги „натискате продължително“ и ги „плъзгате“.\nМожете също да ги сортирате всички наведнъж от „Сортиране“ в горния десен ъгъл на екрана.",
+  "howToUse3Title": "3. Споделете в SNS",
+  "howToUse3Desc": "Докоснете декориран трофей, за да отворите екрана с подробности и да го споделите в 𝕏 (по-рано Twitter), LINE и др.\nМожете също да запазите и споделите целия рафт като изображение от иконата на камера в горния десен ъгъл на горния екран.",
+  "howToUse4Title": "4. Персонализирайте категориите",
+  "howToUse4Desc": "Можете да създадете свои собствени оригинални категории от бутона „Редактиране“ в „Категория“ на екрана за добавяне на трофей.\nИзберете любимите си икони и цветове и се насладете на организирането!",
+  "categoryWork": "работа",
+  "categoryPrivate": "Частно",
+  "skip": "Пауза",
+  "next": "Старт",
+  "appPromoOpenError": "Страницата на магазина не можа да се отвори.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Опростен таймер за фокус",
+  "notificationFinishedToBreakBody": "Нека си вземем почивка.",
+  "notificationFinishedToFocusBody": "Нека започнем следващата сесия за фокус.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Опростен таймер за фокус"
+}

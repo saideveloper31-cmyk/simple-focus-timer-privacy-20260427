@@ -1,0 +1,64 @@
+{
+  "@@locale": "ur",
+  "menuHowToUse": "استعمال کرنے کا طریقہ",
+  "menuRecommendedApps": "تجویز کردہ ایپس",
+  "cancel": "منسوخ کریں۔",
+  "howToUse1Title": "1. ایک کامیابی شامل کریں۔",
+  "howToUse1Desc": "اوپری اسکرین کے نیچے دائیں جانب '+' بٹن کا استعمال کرتے ہوئے ریکارڈ کریں کہ آپ نے کیا حاصل کیا یا آپ کو کس چیز نے خوش کیا۔\nآپ عنوان، تاریخ، میمو کے ساتھ ساتھ ایک تصویر اور ٹرافی کا رنگ اور شکل بھی منتخب کر سکتے ہیں۔",
+  "howToUse2Title": "2. ٹرافیوں کو دوبارہ ترتیب دیں۔",
+  "howToUse2Desc": "آپ شیلف پر دکھائی جانے والی ٹرافیوں کو 'لمبا دبانے' اور 'گھسیٹ کر' کسی بھی پوزیشن پر لے جا سکتے ہیں۔\nآپ اسکرین کے اوپری دائیں جانب 'Sort' سے بھی ان سب کو ایک ساتھ ترتیب دے سکتے ہیں۔",
+  "howToUse3Title": "3. SNS پر اشتراک کریں۔",
+  "howToUse3Desc": "تفصیلات کی اسکرین کھولنے کے لیے سجی ہوئی ٹرافی کو تھپتھپائیں اور اسے 𝕏 (سابقہ ٹویٹر)، لائن، وغیرہ پر شیئر کریں۔\nآپ اوپری اسکرین کے اوپری دائیں جانب کیمرے کے آئیکن سے پورے شیلف کو بطور تصویر محفوظ اور شیئر بھی کر سکتے ہیں۔",
+  "howToUse4Title": "4. زمرہ جات کو حسب ضرورت بنائیں",
+  "howToUse4Desc": "آپ ایڈ ٹرافی اسکرین پر 'زمرہ' میں 'ترمیم' بٹن سے اپنی اصل کیٹیگریز بنا سکتے ہیں۔\nاپنے پسندیدہ شبیہیں اور رنگوں کا انتخاب کریں اور ترتیب دینے سے لطف اٹھائیں!",
+  "categoryWork": "کام",
+  "categoryPrivate": "نجی",
+  "skip": "توقف عارضی",
+  "next": "شروع کریں",
+  "appPromoOpenError": "اسٹور صفحہ نہیں کھل سکا۔",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "سادہ فوکس ٹائمر",
+  "notificationFinishedToBreakBody": "آئیے تھوڑا وقفہ لیں۔",
+  "notificationFinishedToFocusBody": "آئیے اگلا فوکس سیشن شروع کریں۔",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "سادہ فوکس ٹائمر"
+}

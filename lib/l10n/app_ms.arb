@@ -1,0 +1,64 @@
+{
+  "@@locale": "ms",
+  "menuHowToUse": "Cara menggunakan",
+  "menuRecommendedApps": "Aplikasi Disyorkan",
+  "cancel": "Batal",
+  "howToUse1Title": "1. Tambah pencapaian",
+  "howToUse1Desc": "Rakam perkara yang anda capai atau perkara yang menggembirakan anda menggunakan butang '+' di bahagian bawah sebelah kanan skrin atas.\nAnda boleh memilih tajuk, tarikh, memo, serta gambar dan warna serta bentuk trofi.",
+  "howToUse2Title": "2. Susun semula piala",
+  "howToUse2Desc": "Anda boleh memindahkan trofi yang dipaparkan di rak ke mana-mana kedudukan dengan 'menekan lama' dan 'menyeret'nya.\nAnda juga boleh mengisih kesemuanya sekali gus daripada 'Isih' di bahagian atas sebelah kanan skrin.",
+  "howToUse3Title": "3. Kongsi di SNS",
+  "howToUse3Desc": "Ketik trofi yang dihias untuk membuka skrin butiran dan kongsikannya di 𝕏 (dahulunya Twitter), LINE, dsb.\nAnda juga boleh menyimpan dan berkongsi keseluruhan rak sebagai imej daripada ikon kamera di bahagian atas sebelah kanan skrin atas.",
+  "howToUse4Title": "4. Sesuaikan kategori",
+  "howToUse4Desc": "Anda boleh mencipta kategori asal anda sendiri daripada butang 'Edit' dalam 'Kategori' pada skrin tambah trofi.\nPilih ikon dan warna kegemaran anda dan nikmati penganjuran!",
+  "categoryWork": "Kerja",
+  "categoryPrivate": "Persendirian",
+  "skip": "Jeda",
+  "next": "Mula",
+  "appPromoOpenError": "Halaman kedai tidak dapat dibuka.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Pemasa Fokus Ringkas",
+  "notificationFinishedToBreakBody": "Mari berehat sebentar.",
+  "notificationFinishedToFocusBody": "Mari mulakan sesi fokus seterusnya.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Pemasa Fokus Ringkas"
+}

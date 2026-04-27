@@ -1,0 +1,64 @@
+{
+  "@@locale": "af",
+  "menuHowToUse": "Hoe om te gebruik",
+  "menuRecommendedApps": "Aanbevole toepassings",
+  "cancel": "Kanselleer",
+  "howToUse1Title": "1. Voeg 'n prestasie by",
+  "howToUse1Desc": "Teken op wat jy bereik het of wat jou gelukkig gemaak het deur die '+'-knoppie regs onder op die boonste skerm te gebruik.\nJy kan die titel, datum, memo, sowel as 'n foto en die kleur en vorm van die trofee kies.",
+  "howToUse2Title": "2. Herrangskik trofeë",
+  "howToUse2Desc": "Jy kan trofeë wat op die rak vertoon word na enige posisie skuif deur dit te 'langdruk' en 'sleep'.\nJy kan hulle ook almal op een slag sorteer vanaf 'Sorteer' regs bo op die skerm.",
+  "howToUse3Title": "3. Deel op SNS",
+  "howToUse3Desc": "Tik 'n versierde trofee om die besonderhedeskerm oop te maak en deel dit op 𝕏 (voorheen Twitter), LINE, ens.\nJy kan ook die hele rak as 'n prent stoor en deel vanaf die kamera-ikoon regs bo op die boonste skerm.",
+  "howToUse4Title": "4. Pas kategorieë aan",
+  "howToUse4Desc": "Jy kan jou eie oorspronklike kategorieë skep vanaf die 'Redigeer'-knoppie in 'Kategorie' op die trofee-byvoegskerm.\nKies jou gunsteling ikone en kleure en geniet dit om te organiseer!",
+  "categoryWork": "Werk",
+  "categoryPrivate": "Privaat",
+  "skip": "Pouse",
+  "next": "Begin",
+  "appPromoOpenError": "Kon nie die winkelbladsy oopmaak nie.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Eenvoudige Fokus Tydhouer",
+  "notificationFinishedToBreakBody": "Kom ons neem ’n pouse.",
+  "notificationFinishedToFocusBody": "Kom ons begin die volgende fokus-sessie.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Eenvoudige Fokus Tydhouer"
+}

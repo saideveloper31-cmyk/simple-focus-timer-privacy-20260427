@@ -1,0 +1,12 @@
+# ストア申請メタデータ自動化ルール（必須）
+
+- **申請フロー全体**（チェックリスト・連絡先・文字数）の詳細は `prompts/flutter_store_release_prompt.md` のフェーズ D・セクション 7・8 に従う。
+- iOS/Android の申請時に手入力を減らすため、`store_metadata/` と `store_metadata/_submission/` の自動生成を前提とする。
+- 既定運用は iOS 申請のみ。Android 申請（Google Play へのアップロード、Androidスクリーンショット更新）はユーザーの明示指示がある場合のみ実行する。
+- 連絡先や申請フォーム補助項目は `ios/fastlane/.env.default` と `android/fastlane/.env.default` に雛形を持ち、実値は `.env` で上書きする。
+- iOS の **App Review 審査連絡先**（氏名・電話・メール・デモ不要等）は `ios/fastlane/Fastfile` の `APP_REVIEW_INFORMATION` として `deliver` に渡す。言語ごとではなく **全ロケール共通**。上書きは環境変数 `APP_REVIEW_FIRST_NAME` / `APP_REVIEW_LAST_NAME` / `APP_REVIEW_PHONE` / `APP_REVIEW_EMAIL`（`.env`）で行う。
+- iOS の `support_url` と `marketing_url` は **多言語化しない**。`ios/fastlane/Fastfile` で単一URLを定義し、全ロケール共通で `deliver` に渡す。
+- 申請関連の定義を変更したら、必ず `bundle exec fastlane ios generate_metadata_only` と `bundle exec fastlane android generate_metadata_only`（または同等の `fastlane` 呼び出し）を実行して出力更新を確認する。
+- 連絡先・審査メモ・カテゴリ・プライバシーURLの項目名は iOS/Android 間で意味が対応するように維持する。
+- メタデータ文字数は Fastlane 側の自動最適化を前提とする（上限超過時は自動トリムしてアップロード失敗を減らす）。
+- 暗号化ポリシーとして、Apple/OS/SDK 標準機能以外の暗号化実装は導入しない（**自作アルゴリズム禁止**・**外部の特殊な暗号ライブラリ導入禁止**）。

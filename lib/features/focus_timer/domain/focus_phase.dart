@@ -1,0 +1,1 @@
+enum FocusPhase { focus, shortBreak }

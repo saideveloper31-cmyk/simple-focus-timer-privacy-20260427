@@ -1,0 +1,64 @@
+{
+  "@@locale": "sr",
+  "menuHowToUse": "Како користити",
+  "menuRecommendedApps": "Препоручене апликације",
+  "cancel": "Откажи",
+  "howToUse1Title": "1. Додајте достигнуће",
+  "howToUse1Desc": "Забележите шта сте постигли или шта вас је учинило срећним користећи дугме '+' у доњем десном углу горњег екрана.\nМожете одабрати наслов, датум, белешку, као и фотографију и боју и облик трофеја.",
+  "howToUse2Title": "2. Преуредите трофеје",
+  "howToUse2Desc": "Можете да померите трофеје приказане на полици на било коју позицију тако што ћете их „дугим притиском“ и „превлачењем“.\nТакође можете их све сортирати одједном из „Сортирај“ у горњем десном углу екрана.",
+  "howToUse3Title": "3. Подели на СНС",
+  "howToUse3Desc": "Додирните украшени трофеј да бисте отворили екран са детаљима и поделили га на 𝕏 (раније Твиттер), ЛИНЕ итд.\nТакође можете да сачувате и делите целу полицу као слику са иконе камере у горњем десном углу горњег екрана.",
+  "howToUse4Title": "4. Прилагодите категорије",
+  "howToUse4Desc": "Можете креирати сопствене оригиналне категорије помоћу дугмета 'Измени' у 'Категорији' на екрану за додавање трофеја.\nИзаберите своје омиљене иконе и боје и уживајте у организовању!",
+  "categoryWork": "Рад",
+  "categoryPrivate": "Приватно",
+  "skip": "Паузирај",
+  "next": "Покрени",
+  "appPromoOpenError": "Није могуће отворити страницу продавнице.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Једноставан тајмер фокуса",
+  "notificationFinishedToBreakBody": "Хајде да направимо паузу.",
+  "notificationFinishedToFocusBody": "Хајде да започнемо следећу фокус сесију.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Једноставан тајмер фокуса"
+}

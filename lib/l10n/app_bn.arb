@@ -1,0 +1,64 @@
+{
+  "@@locale": "bn",
+  "menuHowToUse": "কিভাবে ব্যবহার করবেন",
+  "menuRecommendedApps": "প্রস্তাবিত অ্যাপ",
+  "cancel": "বাতিল করুন",
+  "howToUse1Title": "1. একটি অর্জন যোগ করুন",
+  "howToUse1Desc": "উপরের স্ক্রিনের নীচে ডানদিকে '+' বোতামটি ব্যবহার করে আপনি কী অর্জন করেছেন বা কী আপনাকে খুশি করেছেন তা রেকর্ড করুন।\nআপনি শিরোনাম, তারিখ, মেমো, সেইসাথে একটি ফটো এবং ট্রফির রঙ এবং আকৃতি চয়ন করতে পারেন।",
+  "howToUse2Title": "2. ট্রফি পুনরায় সাজান",
+  "howToUse2Desc": "আপনি শেল্ফে প্রদর্শিত ট্রফিগুলিকে 'দীর্ঘ-টিপে' এবং 'টেনে' এনে যেকোনো অবস্থানে নিয়ে যেতে পারেন।\nএছাড়াও আপনি পর্দার উপরের ডানদিকে 'বাছাই' থেকে এগুলি একবারে সাজাতে পারেন৷",
+  "howToUse3Title": "3. SNS এ শেয়ার করুন",
+  "howToUse3Desc": "বিশদ স্ক্রীন খুলতে একটি সজ্জিত ট্রফিতে আলতো চাপুন এবং এটি 𝕏 (পূর্বে Twitter), LINE, ইত্যাদিতে শেয়ার করুন।\nএছাড়াও আপনি উপরের স্ক্রিনের উপরের ডানদিকে থাকা ক্যামেরা আইকন থেকে সম্পূর্ণ শেল্ফটিকে একটি চিত্র হিসাবে সংরক্ষণ এবং ভাগ করতে পারেন৷",
+  "howToUse4Title": "4. বিভাগ কাস্টমাইজ করুন",
+  "howToUse4Desc": "অ্যাড ট্রফি স্ক্রিনে 'ক্যাটাগরি'-তে 'সম্পাদনা' বোতাম থেকে আপনি আপনার নিজস্ব মূল বিভাগ তৈরি করতে পারেন।\nআপনার প্রিয় আইকন এবং রং চয়ন করুন এবং আয়োজন উপভোগ করুন!",
+  "categoryWork": "কাজ",
+  "categoryPrivate": "ব্যক্তিগত",
+  "skip": "বিরতি",
+  "next": "শুরু করুন",
+  "appPromoOpenError": "স্টোর পৃষ্ঠা খোলা যায়নি।",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "সহজ ফোকাস টাইমার",
+  "notificationFinishedToBreakBody": "চলুন একটু বিরতি নেই।",
+  "notificationFinishedToFocusBody": "চলুন পরের ফোকাস সেশন শুরু করি।",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "সহজ ফোকাস টাইমার"
+}

@@ -1,0 +1,64 @@
+{
+  "@@locale": "tr",
+  "menuHowToUse": "Nasıl kullanılır?",
+  "menuRecommendedApps": "Onerilen Uygulamalar",
+  "cancel": "İptal",
+  "howToUse1Title": "1. Bir başarı ekleyin",
+  "howToUse1Desc": "Üst ekranın sağ alt kısmındaki '+' düğmesini kullanarak neyi başardığınızı veya sizi neyin mutlu ettiğini kaydedin.\nKupanın başlığını, tarihini, notunu, fotoğrafını ve rengini ve şeklini seçebilirsiniz.",
+  "howToUse2Title": "2. Kupaları yeniden düzenleyin",
+  "howToUse2Desc": "Rafta görüntülenen kupaları 'uzun basarak' ve 'sürükleyerek' herhangi bir konuma taşıyabilirsiniz.\nBunların hepsini ekranın sağ üst köşesindeki 'Sırala' bölümünden de tek seferde sıralayabilirsiniz.",
+  "howToUse3Title": "3. SNS'de paylaş",
+  "howToUse3Desc": "Dekore edilmiş bir kupaya dokunarak ayrıntılar ekranını açın ve bu kupayı (eski adıyla Twitter), SATIR vb. yerlerde paylaşın.\nAyrıca, tüm rafı üst ekranın sağ üst köşesindeki kamera simgesinden görüntü olarak kaydedebilir ve paylaşabilirsiniz.",
+  "howToUse4Title": "4. Kategorileri özelleştirin",
+  "howToUse4Desc": "Kupa ekle ekranında yer alan 'Kategori' kısmındaki 'Düzenle' butonundan kendi orijinal kategorilerinizi oluşturabilirsiniz.\nEn sevdiğiniz simgeleri ve renkleri seçin ve düzenlemenin keyfini çıkarın!",
+  "categoryWork": "Çalışma",
+  "categoryPrivate": "Özel",
+  "skip": "Duraklat",
+  "next": "Başlat",
+  "appPromoOpenError": "Magaza sayfasi acilamadi.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Basit Odak Zamanlayıcı",
+  "notificationFinishedToBreakBody": "Hadi kısa bir mola verelim.",
+  "notificationFinishedToFocusBody": "Hadi bir sonraki odak oturumunu başlatalım.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Basit Odak Zamanlayıcı"
+}

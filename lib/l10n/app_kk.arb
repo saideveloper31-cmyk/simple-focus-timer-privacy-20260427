@@ -1,0 +1,64 @@
+{
+  "@@locale": "kk",
+  "menuHowToUse": "Қалай пайдалануға болады",
+  "menuRecommendedApps": "Ұсынылатын қолданбалар",
+  "cancel": "Болдырмау",
+  "howToUse1Title": "1. Жетістікті қосыңыз",
+  "howToUse1Desc": "Жоғарғы экранның төменгі оң жағындағы '+' түймесін пайдаланып, қол жеткізген нәрселеріңізді немесе сізді қуантқан нәрсені жазып алыңыз.\nТрофейдің тақырыбын, күнін, жадынамасын, сонымен қатар фотосуретті және түсі мен пішінін таңдауға болады.",
+  "howToUse2Title": "2. Трофейлерді қайта реттеңіз",
+  "howToUse2Desc": "Сөреде көрсетілген жүлделерді «ұзақ басып» және «сүйреп апару» арқылы кез келген орынға жылжытуға болады.\nЭкранның жоғарғы оң жағындағы \"Сұрыптау\" арқылы олардың барлығын бірден сұрыптауға болады.",
+  "howToUse3Title": "3. SNS арқылы бөлісіңіз",
+  "howToUse3Desc": "Мәліметтер экранын ашу және оны 𝕏 (бұрынғы Twitter), LINE және т.б. бөлісу үшін безендірілген кубокты түртіңіз.\nСондай-ақ, жоғарғы экранның жоғарғы оң жағындағы камера белгішесі арқылы бүкіл сөрені сурет ретінде сақтауға және ортақ пайдалануға болады.",
+  "howToUse4Title": "4. Санаттарды теңшеу",
+  "howToUse4Desc": "Трофей қосу экранындағы \"Санат\" ішіндегі \"Өңдеу\" түймешігінен өзіңіздің түпнұсқа санаттарыңызды жасауға болады.\nТаңдаулы белгішелер мен түстерді таңдап, ұйымдастырудан ләззат алыңыз!",
+  "categoryWork": "Жұмыс",
+  "categoryPrivate": "Жеке",
+  "skip": "Үзіліс",
+  "next": "Бастау",
+  "appPromoOpenError": "Дүкен бетін ашу мүмкін болмады.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Қарапайым фокус таймері",
+  "notificationFinishedToBreakBody": "Кішкене үзіліс жасайық.",
+  "notificationFinishedToFocusBody": "Келесі фокус сессиясын бастайық.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Қарапайым фокус таймері"
+}

@@ -1,0 +1,1422 @@
+{
+  "tl": {
+    "failed": [
+      {
+        "key": "aboutAppObjectiveDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=%22Happy+Collection%22+is+an+app+that+allows+you+to+record+small+daily+achievements%2C+happy+moments%2C+and+proofs+of+your+hard+work+as+%22trophies%22+and+create+your+own+collection+room.%0A%0AThe+goal+is+to+look+back+on+them+to+boost+your+self-esteem+and+increase+your+daily+motivation. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "aboutAppObjectiveTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=App+Objective (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "achievementDate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Date (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "adDisabledForScreenshot",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Ads+are+disabled+in+screenshot+mode. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "adNotLoaded",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Ad+is+loading.+Please+try+again+in+a+moment. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "addTrophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Add+Achievement (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "appPromoOpenError",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Could+not+open+the+store+page. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "applyDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Apply+this+design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "cancel",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Cancel (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryHobby",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Hobby (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryOther",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Other (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryPrivate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Private (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categorySports",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Sports (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryStudy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Study (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryWork",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Work (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "close",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Close (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactInquiry",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=For+bug+reports+or+feature+requests%2C+please+contact+us+below. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactMail",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Email (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactTwitter",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=%F0%9D%95%8F+%28formerly+Twitter%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "currentDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=In+Use (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "delete",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Delete (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteConfirmMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Are+you+sure+you+want+to+delete+this+record%3F (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteConfirmTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Confirm+Deletion (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteTrophy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Delete+this+trophy (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "doSort",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Sort (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "done",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Done (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "earnedStamp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=You+got+a+stamp%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "edit",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Edit (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "editCategoryTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Edit+Categories (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "emptyTrophyMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=No+trophies+yet.%0AAdd+your+achievements+using+the+%2B+button+at+the+bottom+right%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "errorEmptyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Please+enter+a+title. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse1Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Record+what+you+achieved+or+what+made+you+happy+using+the+%27%2B%27+button+at+the+bottom+right+of+the+top+screen.%0AYou+can+choose+the+title%2C+date%2C+memo%2C+as+well+as+a+photo+and+the+color+and+shape+of+the+trophy. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse1Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=1.+Add+an+achievement (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse2Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=You+can+move+trophies+displayed+on+the+shelf+to+any+position+by+%27long-pressing%27+and+%27dragging%27+them.%0AYou+can+also+sort+them+all+at+once+from+%27Sort%27+at+the+top+right+of+the+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse2Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=2.+Rearrange+trophies (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse3Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Tap+a+decorated+trophy+to+open+the+details+screen+and+share+it+on+%F0%9D%95%8F+%28formerly+Twitter%29%2C+LINE%2C+etc.%0AYou+can+also+save+and+share+the+entire+shelf+as+an+image+from+the+camera+icon+at+the+top+right+of+the+top+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse3Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=3.+Share+on+SNS (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse4Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=You+can+create+your+own+original+categories+from+the+%27Edit%27+button+in+%27Category%27+on+the+add+trophy+screen.%0AChoose+your+favorite+icons+and+colors+and+enjoy+organizing%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse4Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=4.+Customize+categories (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "memo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Memo (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuAboutApp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=About+this+app (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuAppRate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Rate+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuDashboard",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Dashboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuHowToUse",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=How+to+use (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuRateApp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Rate+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuRecommendedApps",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Recommended+Apps (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuShelfDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Shelf+Design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "newCategoryHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=New+Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "next",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Next (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "noSearchResults",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=No+results+found (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "openStore",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Open+Store (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppPimoDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=An+app+that+allows+you+to+easily+add+text+memos+to+your+photos. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppPimoTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Pimo+-+Photo+Memo+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppTennisDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=A+notebook+app+to+record+tennis+tactics+and+insights+to+use+in+matches. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppTennisTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Tennis+Tactics+Note (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppWordBoxDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=A+simple+vocabulary+book+app+to+help+you+learn+new+words+efficiently. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppWordBoxTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=WordBox+-+Vocabulary+Builder (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogContent",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=If+you+like+it%2C+please+rate+it+on+the+store%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogNo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Not+now (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Enjoying+the+app%3F (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogYes",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Rate+it (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "rewardEarnedMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Reward+granted%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sAppTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Template (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sContact",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Contact+Us (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "save",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Save (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveAsImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Save+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveAsImageError",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Failed+to+save+image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveTrophy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Decorate+the+room (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "savedAsImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Saved+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "screenshotCatchcopy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Turn+daily+wins+into+your+personal+collection. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "search",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Search (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "searchHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Search+by+title+or+memo (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "selectColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Select+Color (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "selectIcon",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Select+Icon (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shareCollectionText",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=My+Achievement+Collection%21+%F0%9F%8F%86%0A%0A%23HappyCollection (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shareInstagramWarning",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Please+select+%27Instagram%27+from+the+share+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfBrick",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Brick (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfCherry",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Cherry+Blossom (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfChocolate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Chocolate (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfDark",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Dark+Metal (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfDesignTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Change+Shelf+Design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfGlass",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Glass (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfGold",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Gold (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfIce",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Ice (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfMarble",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Marble (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfNeon",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Neon (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfSpace",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Space (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfWhite",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=White+Wood (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfWood",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Natural+Wood (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "showInterstitialButton",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Show+Interstitial+Ad (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "showRewardedButton",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Show+Rewarded+Ad (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "skip",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Skip (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sort",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Sort (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortCategory",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=By+Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=By+Color+%28Gold%2FSilver%2FBronze%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortConfirmMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Do+you+want+to+sort+the+trophies%3F%0A%28Manual+sorting+will+be+reset%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortNewest",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Newest+First (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortOldest",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Oldest+First (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "stampCardDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Watch+video+ads+to+collect+stamps%21+New+shelf+designs+will+be+unlocked+as+you+collect+them. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "stampCardTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Stamp+Card (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statCategoryBreakdown",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Category+Breakdown (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statThisMonth",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=This+Month (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statTotalTrophies",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Total+Trophies (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyGot",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=You+got+a+special+trophy+%22App+Supporter%22%21+%F0%9F%8F%86 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyMemo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Thank+you+for+rating+our+app%21%0AWe+hope+you+continue+to+enjoy+using+it+%E2%9C%A8 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=App+Supporter (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tapToAddImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Tap+to+add+image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tooltipMenu",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Menu (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tooltipSaveShare",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Save%2FShare+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trackingUsageDescription",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=This+identifier+will+be+used+to+deliver+personalized+ads+to+you. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyCategory",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Trophy+Color (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Memorable+Photo+%28Optional%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyMemo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Memo+%2F+Thoughts (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyMemoHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Record+your+feelings+and+memories+at+that+time (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyShape",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Trophy+Shape (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Title (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyTitleHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=e.g.%2C+Tournament+Champion (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "watchAdButton",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=tl&sl=en&q=Watch+Ad+to+Get+Stamp (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      }
+    ],
+    "skipped": []
+  },
+  "ur": {
+    "failed": [
+      {
+        "key": "aboutAppObjectiveDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=%22Happy+Collection%22+is+an+app+that+allows+you+to+record+small+daily+achievements%2C+happy+moments%2C+and+proofs+of+your+hard+work+as+%22trophies%22+and+create+your+own+collection+room.%0A%0AThe+goal+is+to+look+back+on+them+to+boost+your+self-esteem+and+increase+your+daily+motivation. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "aboutAppObjectiveTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=App+Objective (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "achievementDate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Date (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "adDisabledForScreenshot",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Ads+are+disabled+in+screenshot+mode. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "adNotLoaded",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Ad+is+loading.+Please+try+again+in+a+moment. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "addTrophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Add+Achievement (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "appPromoOpenError",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Could+not+open+the+store+page. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "applyDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Apply+this+design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "cancel",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Cancel (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryHobby",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Hobby (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryOther",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Other (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryPrivate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Private (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categorySports",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Sports (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryStudy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Study (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryWork",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Work (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "close",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Close (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactInquiry",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=For+bug+reports+or+feature+requests%2C+please+contact+us+below. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactMail",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Email (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactTwitter",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=%F0%9D%95%8F+%28formerly+Twitter%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "currentDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=In+Use (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "delete",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Delete (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteConfirmMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Are+you+sure+you+want+to+delete+this+record%3F (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteConfirmTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Confirm+Deletion (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteTrophy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Delete+this+trophy (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "doSort",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Sort (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "done",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Done (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "earnedStamp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=You+got+a+stamp%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "edit",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Edit (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "editCategoryTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Edit+Categories (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "emptyTrophyMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=No+trophies+yet.%0AAdd+your+achievements+using+the+%2B+button+at+the+bottom+right%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "errorEmptyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Please+enter+a+title. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse1Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Record+what+you+achieved+or+what+made+you+happy+using+the+%27%2B%27+button+at+the+bottom+right+of+the+top+screen.%0AYou+can+choose+the+title%2C+date%2C+memo%2C+as+well+as+a+photo+and+the+color+and+shape+of+the+trophy. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse1Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=1.+Add+an+achievement (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse2Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=You+can+move+trophies+displayed+on+the+shelf+to+any+position+by+%27long-pressing%27+and+%27dragging%27+them.%0AYou+can+also+sort+them+all+at+once+from+%27Sort%27+at+the+top+right+of+the+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse2Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=2.+Rearrange+trophies (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse3Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Tap+a+decorated+trophy+to+open+the+details+screen+and+share+it+on+%F0%9D%95%8F+%28formerly+Twitter%29%2C+LINE%2C+etc.%0AYou+can+also+save+and+share+the+entire+shelf+as+an+image+from+the+camera+icon+at+the+top+right+of+the+top+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse3Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=3.+Share+on+SNS (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse4Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=You+can+create+your+own+original+categories+from+the+%27Edit%27+button+in+%27Category%27+on+the+add+trophy+screen.%0AChoose+your+favorite+icons+and+colors+and+enjoy+organizing%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse4Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=4.+Customize+categories (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "memo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Memo (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuAboutApp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=About+this+app (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuAppRate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Rate+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuDashboard",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Dashboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuHowToUse",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=How+to+use (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuRateApp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Rate+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuRecommendedApps",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Recommended+Apps (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuShelfDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Shelf+Design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "newCategoryHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=New+Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "next",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Next (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "noSearchResults",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=No+results+found (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "openStore",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Open+Store (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppPimoDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=An+app+that+allows+you+to+easily+add+text+memos+to+your+photos. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppPimoTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Pimo+-+Photo+Memo+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppTennisDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=A+notebook+app+to+record+tennis+tactics+and+insights+to+use+in+matches. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppTennisTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Tennis+Tactics+Note (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppWordBoxDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=A+simple+vocabulary+book+app+to+help+you+learn+new+words+efficiently. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppWordBoxTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=WordBox+-+Vocabulary+Builder (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogContent",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=If+you+like+it%2C+please+rate+it+on+the+store%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogNo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Not+now (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Enjoying+the+app%3F (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogYes",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Rate+it (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "rewardEarnedMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Reward+granted%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sAppTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Template (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sContact",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Contact+Us (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "save",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Save (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveAsImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Save+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveAsImageError",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Failed+to+save+image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveTrophy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Decorate+the+room (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "savedAsImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Saved+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "screenshotCatchcopy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Turn+daily+wins+into+your+personal+collection. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "search",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Search (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "searchHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Search+by+title+or+memo (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "selectColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Select+Color (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "selectIcon",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Select+Icon (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shareCollectionText",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=My+Achievement+Collection%21+%F0%9F%8F%86%0A%0A%23HappyCollection (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shareInstagramWarning",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Please+select+%27Instagram%27+from+the+share+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfBrick",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Brick (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfCherry",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Cherry+Blossom (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfChocolate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Chocolate (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfDark",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Dark+Metal (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfDesignTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Change+Shelf+Design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfGlass",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Glass (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfGold",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Gold (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfIce",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Ice (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfMarble",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Marble (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfNeon",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Neon (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfSpace",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Space (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfWhite",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=White+Wood (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfWood",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Natural+Wood (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "showInterstitialButton",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Show+Interstitial+Ad (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "showRewardedButton",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Show+Rewarded+Ad (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "skip",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Skip (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sort",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Sort (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortCategory",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=By+Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=By+Color+%28Gold%2FSilver%2FBronze%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortConfirmMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Do+you+want+to+sort+the+trophies%3F%0A%28Manual+sorting+will+be+reset%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortNewest",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Newest+First (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortOldest",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Oldest+First (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "stampCardDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Watch+video+ads+to+collect+stamps%21+New+shelf+designs+will+be+unlocked+as+you+collect+them. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "stampCardTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Stamp+Card (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statCategoryBreakdown",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Category+Breakdown (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statThisMonth",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=This+Month (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statTotalTrophies",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Total+Trophies (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyGot",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=You+got+a+special+trophy+%22App+Supporter%22%21+%F0%9F%8F%86 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyMemo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Thank+you+for+rating+our+app%21%0AWe+hope+you+continue+to+enjoy+using+it+%E2%9C%A8 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=App+Supporter (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tapToAddImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Tap+to+add+image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tooltipMenu",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Menu (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tooltipSaveShare",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Save%2FShare+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trackingUsageDescription",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=This+identifier+will+be+used+to+deliver+personalized+ads+to+you. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyCategory",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Trophy+Color (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Memorable+Photo+%28Optional%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyMemo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Memo+%2F+Thoughts (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyMemoHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Record+your+feelings+and+memories+at+that+time (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyShape",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Trophy+Shape (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Title (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyTitleHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=e.g.%2C+Tournament+Champion (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "watchAdButton",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=ur&sl=en&q=Watch+Ad+to+Get+Stamp (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      }
+    ],
+    "skipped": []
+  },
+  "bn": {
+    "failed": [
+      {
+        "key": "aboutAppObjectiveDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=%22Happy+Collection%22+is+an+app+that+allows+you+to+record+small+daily+achievements%2C+happy+moments%2C+and+proofs+of+your+hard+work+as+%22trophies%22+and+create+your+own+collection+room.%0A%0AThe+goal+is+to+look+back+on+them+to+boost+your+self-esteem+and+increase+your+daily+motivation. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "aboutAppObjectiveTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=App+Objective (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "achievementDate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Date (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "addTrophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Add+Achievement (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "applyDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Apply+this+design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "cancel",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Cancel (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryHobby",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Hobby (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryOther",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Other (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryPrivate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Private (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categorySports",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Sports (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryStudy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Study (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "categoryWork",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Work (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "close",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Close (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactInquiry",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=For+bug+reports+or+feature+requests%2C+please+contact+us+below. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactMail",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Email (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "contactTwitter",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=%F0%9D%95%8F+%28formerly+Twitter%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "currentDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=In+Use (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "delete",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Delete (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteConfirmMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Are+you+sure+you+want+to+delete+this+record%3F (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteConfirmTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Confirm+Deletion (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "deleteTrophy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Delete+this+trophy (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "doSort",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Sort (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "done",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Done (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "earnedStamp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=You+got+a+stamp%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "edit",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Edit (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "editCategoryTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Edit+Categories (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "emptyTrophyMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=No+trophies+yet.%0AAdd+your+achievements+using+the+%2B+button+at+the+bottom+right%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "errorEmptyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Please+enter+a+title. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse1Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Record+what+you+achieved+or+what+made+you+happy+using+the+%27%2B%27+button+at+the+bottom+right+of+the+top+screen.%0AYou+can+choose+the+title%2C+date%2C+memo%2C+as+well+as+a+photo+and+the+color+and+shape+of+the+trophy. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse1Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=1.+Add+an+achievement (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse2Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=You+can+move+trophies+displayed+on+the+shelf+to+any+position+by+%27long-pressing%27+and+%27dragging%27+them.%0AYou+can+also+sort+them+all+at+once+from+%27Sort%27+at+the+top+right+of+the+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse2Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=2.+Rearrange+trophies (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse3Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Tap+a+decorated+trophy+to+open+the+details+screen+and+share+it+on+%F0%9D%95%8F+%28formerly+Twitter%29%2C+LINE%2C+etc.%0AYou+can+also+save+and+share+the+entire+shelf+as+an+image+from+the+camera+icon+at+the+top+right+of+the+top+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse3Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=3.+Share+on+SNS (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse4Desc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=You+can+create+your+own+original+categories+from+the+%27Edit%27+button+in+%27Category%27+on+the+add+trophy+screen.%0AChoose+your+favorite+icons+and+colors+and+enjoy+organizing%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "howToUse4Title",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=4.+Customize+categories (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "memo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Memo (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuAboutApp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=About+this+app (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuAppRate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Rate+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuDashboard",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Dashboard (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuHowToUse",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=How+to+use (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuRateApp",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Rate+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "menuShelfDesign",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Shelf+Design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "newCategoryHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=New+Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "next",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Next (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "noSearchResults",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=No+results+found (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "openStore",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Open+Store (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppPimoDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=An+app+that+allows+you+to+easily+add+text+memos+to+your+photos. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppPimoTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Pimo+-+Photo+Memo+App (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppTennisDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=A+notebook+app+to+record+tennis+tactics+and+insights+to+use+in+matches. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppTennisTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Tennis+Tactics+Note (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppWordBoxDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=A+simple+vocabulary+book+app+to+help+you+learn+new+words+efficiently. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "recAppWordBoxTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=WordBox+-+Vocabulary+Builder (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogContent",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=If+you+like+it%2C+please+rate+it+on+the+store%21 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogNo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Not+now (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Enjoying+the+app%3F (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "reviewDialogYes",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Rate+it (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sAppTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Template (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sContact",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Contact+Us (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "save",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Save (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveAsImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Save+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveAsImageError",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Failed+to+save+image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "saveTrophy",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Decorate+the+room (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "savedAsImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Saved+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "search",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Search (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "searchHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Search+by+title+or+memo (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "selectColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Select+Color (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "selectIcon",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Select+Icon (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shareCollectionText",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=My+Achievement+Collection%21+%F0%9F%8F%86%0A%0A%23HappyCollection (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shareInstagramWarning",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Please+select+%27Instagram%27+from+the+share+screen. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfBrick",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Brick (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfCherry",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Cherry+Blossom (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfChocolate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Chocolate (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfDark",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Dark+Metal (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfDesignTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Change+Shelf+Design (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfGlass",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Glass (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfGold",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Gold (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfIce",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Ice (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfMarble",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Marble (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfNeon",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Neon (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfSpace",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Space (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfWhite",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=White+Wood (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "shelfWood",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Natural+Wood (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "skip",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Skip (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sort",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Sort (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortCategory",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=By+Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=By+Color+%28Gold%2FSilver%2FBronze%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortConfirmMessage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Do+you+want+to+sort+the+trophies%3F%0A%28Manual+sorting+will+be+reset%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortNewest",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Newest+First (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "sortOldest",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Oldest+First (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "stampCardDesc",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Watch+video+ads+to+collect+stamps%21+New+shelf+designs+will+be+unlocked+as+you+collect+them. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "stampCardTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Stamp+Card (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statCategoryBreakdown",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Category+Breakdown (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statThisMonth",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=This+Month (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "statTotalTrophies",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Total+Trophies (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyGot",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=You+got+a+special+trophy+%22App+Supporter%22%21+%F0%9F%8F%86 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyMemo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Thank+you+for+rating+our+app%21%0AWe+hope+you+continue+to+enjoy+using+it+%E2%9C%A8 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "supporterTrophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=App+Supporter (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tapToAddImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Tap+to+add+image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tooltipMenu",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Menu (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "tooltipSaveShare",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Save%2FShare+as+Image (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trackingUsageDescription",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=This+identifier+will+be+used+to+deliver+personalized+ads+to+you. (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyCategory",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Category (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyColor",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Trophy+Color (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyImage",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Memorable+Photo+%28Optional%29 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyMemo",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Memo+%2F+Thoughts (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyMemoHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Record+your+feelings+and+memories+at+that+time (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyShape",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Trophy+Shape (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyTitle",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Title (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "trophyTitleHint",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=e.g.%2C+Tournament+Champion (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      },
+      {
+        "key": "watchAdButton",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=bn&sl=en&q=Watch+Ad+to+Get+Stamp (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      }
+    ],
+    "skipped": []
+  },
+  "uk": {
+    "failed": [
+      {
+        "key": "achievementDate",
+        "reason": "translate_failed: Translation failed after retries: HTTPSConnectionPool(host='translate.google.com', port=443): Max retries exceeded with url: /m?tl=uk&sl=en&q=Date (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+      }
+    ],
+    "skipped": []
+  }
+}

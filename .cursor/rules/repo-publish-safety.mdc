@@ -1,0 +1,22 @@
+# GitHub公開時の除外ルール（必須）
+
+- 新規アプリの実装・申請手順そのものは `prompts/flutter_store_release_prompt.md` を参照（公開前チェックは同プロンプトの「実行チェックリスト」も併用する）。
+- このプロジェクトを GitHub に公開する際は、以下をコミット対象から除外すること。
+
+- 機密情報
+  - `.env` / `*.env.*`（ただし `.env.default` は共有可）
+  - 鍵・証明書（`*.p8`, `*.pem`, `*.mobileprovision`, `*.jks`, `*.keystore`）
+  - 認証情報JSON（`*service-account*.json`, `*credentials*.json`）
+  - **運用ルール**: `.p8` はプロジェクト配下に置かず、ホーム配下などリポジトリ外パスで管理する
+- 生成物
+  - `build/`, `.dart_tool/`, `.flutter-plugins-dependencies`
+  - `screenshots/`, `screenshots_tmp/`, `store_metadata/`, `store_metadata_variants/`, `README_STORE.md`
+  - `**/fastlane/report.xml`, `**/fastlane/Preview.html`
+- ローカル専用設定
+  - `.cursor/` は原則除外し、`/.cursor/rules/**` のみ共有対象
+
+## 運用ルール
+
+- 新しい自動生成物・認証ファイルを追加した場合は、必ず `.gitignore` に追記する。
+- 公開前に `git status --ignored` で不要ファイルが除外されていることを確認する。
+- 機密ファイルが誤って追跡対象になっている場合は、`git rm --cached` で追跡解除してから push する。

@@ -1,0 +1,64 @@
+{
+  "@@locale": "fr",
+  "menuHowToUse": "Comment utiliser",
+  "menuRecommendedApps": "Applications recommandées",
+  "cancel": "Annuler",
+  "howToUse1Title": "1. Ajouter une réalisation",
+  "howToUse1Desc": "Enregistrez ce que vous avez accompli ou ce qui vous a rendu heureux en utilisant le bouton « + » en bas à droite de l'écran supérieur.\nVous pouvez choisir le titre, la date, le mémo, ainsi qu'une photo ainsi que la couleur et la forme du trophée.",
+  "howToUse2Title": "2. Réorganiser les trophées",
+  "howToUse2Desc": "Vous pouvez déplacer les trophées affichés sur l'étagère vers n'importe quelle position en les « appuyant longuement » et en les « faisant glisser ».\nVous pouvez également les trier tous en même temps depuis « Trier » en haut à droite de l'écran.",
+  "howToUse3Title": "3. Partager sur SNS",
+  "howToUse3Desc": "Appuyez sur un trophée décoré pour ouvrir l'écran de détails et partagez-le sur 𝕏 (anciennement Twitter), LINE, etc.\nVous pouvez également enregistrer et partager l'intégralité de l'étagère sous forme d'image à partir de l'icône de l'appareil photo en haut à droite de l'écran supérieur.",
+  "howToUse4Title": "4. Personnaliser les catégories",
+  "howToUse4Desc": "Vous pouvez créer vos propres catégories originales à partir du bouton « Modifier » dans « Catégorie » sur l'écran d'ajout de trophée.\nChoisissez vos icônes et couleurs préférées et amusez-vous à organiser !",
+  "categoryWork": "Travail",
+  "categoryPrivate": "Privé",
+  "skip": "Mettre en pause",
+  "next": "Démarrer",
+  "appPromoOpenError": "Impossible d'ouvrir la page du magasin.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Minuteur de Concentration Simple",
+  "notificationFinishedToBreakBody": "Prenons une pause.",
+  "notificationFinishedToFocusBody": "Commençons la prochaine session de concentration.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Minuteur de Concentration Simple"
+}

@@ -1,0 +1,64 @@
+{
+  "@@locale": "en",
+  "menuHowToUse": "How to use",
+  "menuSettings": "Settings",
+  "menuRecommendedApps": "Recommended Apps",
+  "cancel": "Cancel",
+  "howToUse1Title": "1. Choose a focus mode",
+  "howToUse1Desc": "Use the switcher to choose Work (focus) or Private (break).\nThe timer duration is automatically set based on the selected mode.",
+  "howToUse2Title": "2. Start the timer",
+  "howToUse2Desc": "Press play to start the countdown.\nUse the progress bar to check the current session status.",
+  "howToUse3Title": "3. Pause and resume",
+  "howToUse3Desc": "Pause when you need a quick break, then resume anytime.\nThis keeps your session flexible without losing track.",
+  "howToUse4Title": "4. Reset for the next round",
+  "howToUse4Desc": "Use reset to return the selected mode to its default time.\nSwitch modes and repeat focus and break cycles smoothly.",
+  "categoryWork": "Work",
+  "categoryPrivate": "Private",
+  "skip": "Pause",
+  "next": "Start",
+  "appPromoOpenError": "Could not open the store page.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Simple Focus Timer",
+  "notificationFinishedToBreakBody": "Let's take a break.",
+  "notificationFinishedToFocusBody": "Let's start the next focus session.",
+  "appTitle": "Simple Focus Timer"
+}

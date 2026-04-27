@@ -1,0 +1,1 @@
+Pequenos bugs corrigidos e desempenho melhorado.

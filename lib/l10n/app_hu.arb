@@ -1,0 +1,64 @@
+{
+  "@@locale": "hu",
+  "menuHowToUse": "Hogyan kell használni",
+  "menuRecommendedApps": "Ajanlott alkalmazasok",
+  "cancel": "Mégse",
+  "howToUse1Title": "1. Adjon hozzá egy kitüntetést",
+  "howToUse1Desc": "A felső képernyő jobb alsó sarkában található „+” gomb segítségével rögzítse, mit ért el, vagy mi tett boldoggá.\nKiválaszthatja a trófea címét, dátumát, feljegyzését, valamint fényképét, színét és formáját.",
+  "howToUse2Title": "2. Rendezd át a trófeákat",
+  "howToUse2Desc": "A polcon kihelyezett trófeákat tetszőleges pozícióba mozgathatja „hosszú lenyomással” és „húzással”.\nEgyszerre is rendezheti őket a képernyő jobb felső sarkában található „Rendezés” menüpontban.",
+  "howToUse3Title": "3. Oszd meg az SNS-en",
+  "howToUse3Desc": "Koppintson egy díszített trófeára a részletek képernyőjének megnyitásához, és ossza meg a 𝕏 (korábban Twitter), LINE stb.\nA teljes polcot képként is mentheti és megoszthatja a felső képernyő jobb felső sarkában található kameraikon segítségével.",
+  "howToUse4Title": "4. A kategóriák testreszabása",
+  "howToUse4Desc": "Létrehozhatja saját eredeti kategóriáit a trófea hozzáadása képernyőn található „Kategória” menü „Szerkesztés” gombjával.\nVálassza ki kedvenc ikonjait és színeit, és élvezze a rendszerezést!",
+  "categoryWork": "Munka",
+  "categoryPrivate": "Magán",
+  "skip": "Szünet",
+  "next": "Indítás",
+  "appPromoOpenError": "Nem sikerult megnyitni az aruhaz oldalat.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Egyszerű fókusz időzítő",
+  "notificationFinishedToBreakBody": "Tartsunk egy kis szünetet.",
+  "notificationFinishedToFocusBody": "Kezdjük el a következő fókusz szakaszt.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Egyszerű fókusz időzítő"
+}

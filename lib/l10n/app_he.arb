@@ -1,0 +1,64 @@
+{
+  "@@locale": "he",
+  "menuHowToUse": "כיצד להשתמש",
+  "menuRecommendedApps": "אפליקציות מומלצות",
+  "cancel": "לְבַטֵל",
+  "howToUse1Title": "1. הוסף הישג",
+  "howToUse1Desc": "הקלט מה השגת או מה שימח אותך באמצעות כפתור '+' בפינה השמאלית התחתונה של המסך העליון.\nאתה יכול לבחור את הכותרת, התאריך, התזכיר, כמו גם תמונה ואת הצבע והצורה של הגביע.",
+  "howToUse2Title": "2. סידור גביעים מחדש",
+  "howToUse2Desc": "אתה יכול להעביר גביעים המוצגים על המדף לכל מיקום על ידי 'לחיצה ארוכה' ו'גרירה' שלהם.\nאתה יכול גם למיין את כולם בבת אחת מ'מיין' בפינה השמאלית העליונה של המסך.",
+  "howToUse3Title": "3. שתפו ב-SNS",
+  "howToUse3Desc": "הקש על גביע מעוטר כדי לפתוח את מסך הפרטים ולשתף אותו ב- 𝕏 (לשעבר טוויטר), LINE וכו'.\nניתן גם לשמור ולשתף את כל המדף כתמונה מסמל המצלמה בפינה השמאלית העליונה של המסך העליון.",
+  "howToUse4Title": "4. התאם אישית קטגוריות",
+  "howToUse4Desc": "אתה יכול ליצור קטגוריות מקוריות משלך מהלחצן 'ערוך' ב'קטגוריה' במסך הוספת הגביע.\nבחר את הסמלים והצבעים המועדפים עליך ותהנה מהארגון!",
+  "categoryWork": "עֲבוֹדָה",
+  "categoryPrivate": "פְּרָטִי",
+  "skip": "השהה",
+  "next": "התחל",
+  "appPromoOpenError": "לא ניתן היה לפתוח את עמוד החנות.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "טיימר ריכוז פשוט",
+  "notificationFinishedToBreakBody": "בואו ניקח הפסקה.",
+  "notificationFinishedToFocusBody": "בואו נתחיל את סשן הריכוז הבא.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "טיימר ריכוז פשוט"
+}

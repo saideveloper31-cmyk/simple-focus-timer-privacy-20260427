@@ -1,0 +1,64 @@
+{
+  "@@locale": "ro",
+  "menuHowToUse": "Mod de utilizare",
+  "menuRecommendedApps": "Aplicații recomandate",
+  "cancel": "Anulează",
+  "howToUse1Title": "1. Adaugă o realizare",
+  "howToUse1Desc": "Înregistrează ce ai realizat sau ce te-a mulțumit folosind butonul „+” din partea dreaptă jos a ecranului de sus.\nPuteți alege titlul, data, nota, precum și o fotografie și culoarea și forma trofeului.",
+  "howToUse2Title": "2. Rearanjați trofeele",
+  "howToUse2Desc": "Puteți muta trofeele afișate pe raft în orice poziție prin „presare lungă” și „tragere” a acestora.\nDe asemenea, le puteți sorta pe toate simultan din „Sortare” din partea dreaptă sus a ecranului.",
+  "howToUse3Title": "3. Distribuie pe SNS",
+  "howToUse3Desc": "Atingeți un trofeu decorat pentru a deschide ecranul cu detalii și pentru a-l partaja pe „” (anterior Twitter), pe LINIE ETC.\nDe asemenea, puteți salva și partaja întregul raft ca imagine din pictograma camerei din partea dreaptă sus a ecranului de sus.",
+  "howToUse4Title": "4. Personalizați categoriile",
+  "howToUse4Desc": "Îți poți crea propriile categorii originale din butonul „Editează” din „Categorie” de pe ecranul de adăugare a trofeului.\nAlegeți pictogramele și culorile preferate și bucurați-vă de organizare!",
+  "categoryWork": "Muncă",
+  "categoryPrivate": "Privat",
+  "skip": "Pauză",
+  "next": "Pornește",
+  "appPromoOpenError": "Pagina magazinului nu a putut fi deschisă.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Cronometru simplu de concentrare",
+  "notificationFinishedToBreakBody": "Hai să luăm o pauză.",
+  "notificationFinishedToFocusBody": "Hai să începem următoarea sesiune de concentrare.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Cronometru simplu de concentrare"
+}

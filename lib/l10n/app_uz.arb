@@ -1,0 +1,64 @@
+{
+  "@@locale": "uz",
+  "menuHowToUse": "Qanday foydalanish kerak",
+  "menuRecommendedApps": "Tavsiya etilgan ilovalar",
+  "cancel": "Bekor qilish",
+  "howToUse1Title": "1. Yutuq qo'shing",
+  "howToUse1Desc": "Yuqori ekranning pastki o'ng tomonidagi \"+\" tugmasi yordamida erishgan narsalaringizni yoki sizni nima xursand qilganini yozib oling.\nSiz kubokning sarlavhasi, sanasi, eslatmasi, shuningdek fotosurati va rangi va shaklini tanlashingiz mumkin.",
+  "howToUse2Title": "2. Kuboklarni qayta tartiblash",
+  "howToUse2Desc": "Siz javonda ko'rsatilgan kuboklarni \"uzoq bosib\" va \"surash\" orqali istalgan joyga ko'chirishingiz mumkin.\nSiz ularni bir vaqtning o'zida ekranning yuqori o'ng tomonidagi “Sartlash” orqali saralashingiz mumkin.",
+  "howToUse3Title": "3. SNS orqali ulashing",
+  "howToUse3Desc": "Tafsilotlar ekranini ochish va uni 𝕏 (ilgari Twitter), LINE va hokazolarda baham ko‘rish uchun bezatilgan kubokni bosing.\nShuningdek, yuqori ekranning yuqori o‘ng tomonidagi kamera belgisidan butun javonni tasvir sifatida saqlashingiz va baham ko‘rishingiz mumkin.",
+  "howToUse4Title": "4. Kategoriyalarni moslashtiring",
+  "howToUse4Desc": "Kubok qoʻshish ekranidagi “Kategoriya”dagi “Tahrirlash” tugmasidan oʻzingizning original toifalaringizni yaratishingiz mumkin.\nSevimli piktogramma va ranglaringizni tanlang va tartibga solishdan zavqlaning!",
+  "categoryWork": "Ish",
+  "categoryPrivate": "Shaxsiy",
+  "skip": "Pauza",
+  "next": "Boshlash",
+  "appPromoOpenError": "Doʻkon sahifasini ochib boʻlmadi.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Oddiy fokus taymeri",
+  "notificationFinishedToBreakBody": "Keling, biroz tanaffus qilamiz.",
+  "notificationFinishedToFocusBody": "Keyingi fokus sessiyasini boshlaymiz.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Oddiy fokus taymeri"
+}

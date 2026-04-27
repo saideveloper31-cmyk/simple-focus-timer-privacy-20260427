@@ -1,0 +1,64 @@
+{
+  "@@locale": "zh_TW",
+  "skip": "暫停",
+  "next": "開始",
+  "cancel": "取消",
+  "menuRecommendedApps": "推薦應用",
+  "menuHowToUse": "使用方法",
+  "howToUse1Title": "1. 添加成就",
+  "howToUse1Desc": "使用主螢幕右下角的 '+' 按鈕記錄您取得的成就或讓您高興的事情。\n您可以選擇標題、日期、備註以及照片和獎杯的顏色與形狀。",
+  "howToUse2Title": "2. 重新排列獎杯",
+  "howToUse2Desc": "您可以通過“長按”並“拖動”來將架子上的獎杯移動到任何位置。\n您還可以通過螢幕右上角的“排序”一次性對它們進行排序。",
+  "howToUse3Title": "3. 分享到社交網絡",
+  "howToUse3Desc": "點擊裝飾好的獎杯打開詳細信息螢幕，並將其分享到 𝕏（原Twitter）、LINE等。\n您還可以通過主螢幕右上角的相機圖示將整個架子儲存並分享為圖像。",
+  "howToUse4Title": "4. 自定義類別",
+  "howToUse4Desc": "您可以在添加獎杯螢幕上的“類別”中通過“編輯”按鈕創建您自己的原創類別。\n選擇您最喜歡的圖示和顏色，享受整理的樂趣！",
+  "categoryWork": "工作",
+  "categoryPrivate": "私人",
+  "appPromoOpenError": "無法開啟商店頁面。",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "簡約專注計時器",
+  "notificationFinishedToBreakBody": "來休息一下吧。",
+  "notificationFinishedToFocusBody": "開始下一輪專注吧。",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "簡約專注計時器"
+}

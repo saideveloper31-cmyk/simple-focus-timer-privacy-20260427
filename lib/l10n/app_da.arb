@@ -1,0 +1,64 @@
+{
+  "@@locale": "da",
+  "menuHowToUse": "Sådan bruges",
+  "menuRecommendedApps": "Anbefalede apps",
+  "cancel": "Ophæve",
+  "howToUse1Title": "1. Tilføj en præstation",
+  "howToUse1Desc": "Optag, hvad du opnåede, eller hvad der gjorde dig glad ved at bruge '+'-knappen nederst til højre på den øverste skærm.\nDu kan vælge titel, dato, notat samt et foto og trofæets farve og form.",
+  "howToUse2Title": "2. Omarranger trofæer",
+  "howToUse2Desc": "Du kan flytte trofæer vist på hylden til en hvilken som helst position ved at 'trykke længe' og 'trække' dem.\nDu kan også sortere dem alle på én gang fra 'Sorter' øverst til højre på skærmen.",
+  "howToUse3Title": "3. Del på SNS",
+  "howToUse3Desc": "Tryk på et dekoreret trofæ for at åbne detaljeskærmen og dele det på 𝕏 (tidligere Twitter), LINE osv.\nDu kan også gemme og dele hele hylden som et billede fra kameraikonet øverst til højre på den øverste skærm.",
+  "howToUse4Title": "4. Tilpas kategorier",
+  "howToUse4Desc": "Du kan oprette dine egne originale kategorier fra knappen 'Rediger' i 'Kategori' på skærmen Tilføj trofæ.\nVælg dine yndlingsikoner og -farver og nyd at organisere!",
+  "categoryWork": "Arbejde",
+  "categoryPrivate": "Privat",
+  "skip": "Pause",
+  "next": "Start",
+  "appPromoOpenError": "Kunne ikke åbne butikssiden.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Simpel Fokus-timer",
+  "notificationFinishedToBreakBody": "Lad os tage en pause.",
+  "notificationFinishedToFocusBody": "Lad os starte den næste fokussession.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Simpel Fokus-timer"
+}

@@ -1,0 +1,64 @@
+{
+  "@@locale": "th",
+  "menuHowToUse": "วิธีใช้",
+  "menuRecommendedApps": "แอพที่แนะนำ",
+  "cancel": "ยกเลิก",
+  "howToUse1Title": "1. เพิ่มความสำเร็จ",
+  "howToUse1Desc": "บันทึกสิ่งที่คุณประสบความสำเร็จหรืออะไรที่ทำให้คุณมีความสุขโดยใช้ปุ่ม '+' ที่ด้านล่างขวาของหน้าจอด้านบน\nคุณสามารถเลือกชื่อ วันที่ บันทึก รวมถึงรูปถ่าย ตลอดจนสีและรูปร่างของถ้วยรางวัลได้",
+  "howToUse2Title": "2. จัดเรียงถ้วยรางวัลใหม่",
+  "howToUse2Desc": "คุณสามารถย้ายถ้วยรางวัลที่แสดงบนชั้นวางไปยังตำแหน่งใดก็ได้โดย 'กดค้างไว้' และ 'ลาก' ถ้วยรางวัลเหล่านั้น\nคุณยังสามารถจัดเรียงทั้งหมดพร้อมกันได้จาก \"จัดเรียง\" ที่มุมขวาบนของหน้าจอ",
+  "howToUse3Title": "3. แชร์บน SNS",
+  "howToUse3Desc": "แตะถ้วยรางวัลที่ตกแต่งแล้วเพื่อเปิดหน้าจอรายละเอียดและแชร์บน 𝕏 (เดิมคือ Twitter), LINE ฯลฯ\nคุณยังสามารถบันทึกและแชร์ชั้นวางทั้งหมดเป็นรูปภาพได้จากไอคอนกล้องที่มุมขวาบนของหน้าจอด้านบน",
+  "howToUse4Title": "4. ปรับแต่งหมวดหมู่",
+  "howToUse4Desc": "คุณสามารถสร้างหมวดหมู่ดั้งเดิมของคุณเองได้จากปุ่ม 'แก้ไข' ใน 'หมวดหมู่' บนหน้าจอเพิ่มถ้วยรางวัล\nเลือกไอคอนและสีที่คุณชื่นชอบแล้วสนุกกับการจัดระเบียบ!",
+  "categoryWork": "งาน",
+  "categoryPrivate": "ส่วนตัว",
+  "skip": "หยุดชั่วคราว",
+  "next": "เริ่ม",
+  "appPromoOpenError": "ไม่สามารถเปิดหน้าร้านได้",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "ตัวจับเวลาโฟกัสแบบเรียบง่าย",
+  "notificationFinishedToBreakBody": "พักสักครู่กันเถอะ",
+  "notificationFinishedToFocusBody": "มาเริ่มช่วงโฟกัสถัดไปกันเถอะ",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "ตัวจับเวลาโฟกัสแบบเรียบง่าย"
+}

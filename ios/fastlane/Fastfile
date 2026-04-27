@@ -1,0 +1,1168 @@
+# encoding: UTF-8
+default_platform(:ios)
+require "fileutils"
+require "json"
+
+platform :ios do
+  
+  before_all do
+    # メタデータ生成は認証不要で実行できるよう、認証処理は各アップロードlane側で行う。
+    export_store_metadata_outputs!
+  end
+  
+  # ==========================================
+  # 共通メタデータ定義（全言語共通）
+  # ==========================================
+  STORE_METADATA_DIR = File.expand_path("../../store_metadata", __dir__)
+  README_STORE_PATH = File.expand_path("../../README_STORE.md", __dir__)
+  ROOT_DIR = File.expand_path("../..", __dir__)
+  IOS_SCREENSHOTS_DIR = File.join(ROOT_DIR, "screenshots", "ios")
+  PROHIBITED_PATTERN = /(無料|no\.?1|No\.?1|NO\.?1)/
+  APP_IDENTIFIER = "com.sai.timer" # ※実際のバンドルIDに変更してください
+  SKU = "com.sai.timer"                        # ※任意の管理ID（SKU）に変更してください
+  PRIMARY_LANGUAGE = "en-US"                   # プライマリ言語
+  APP_STORE_SUPPORTED_LOCALES = %w[
+    ar-SA ca cs da de-DE el en-AU en-CA en-GB en-US es-ES es-MX fi
+    fr-CA fr-FR he hi hr hu id it ja ko ms nl-NL no pl pt-BR pt-PT
+    ro ru sk sv th tr uk vi zh-Hans zh-Hant
+  ].freeze
+  LOCALE_ALIASES_FOR_APP_STORE = {
+    "en" => "en-US",
+    "ar" => "ar-SA",
+    "fr" => "fr-FR",
+    "it-IT" => "it",
+    "nb" => "no",
+    "pl-PL" => "pl",
+    "tr-TR" => "tr"
+  }.freeze
+  PRICE_TIER = 0                               # 価格ティア（0 = 無料）
+  COPYRIGHT = "#{Time.now.year} Yui Sakamoto. All rights reserved." # ※ご自身の名前や会社名に変更してください
+  # support_url / marketing_url は全ロケール共通URLを使用する（ローカライズしない）。
+  # deliver の仕様上、値は Hash で渡す必要があるため default のみ定義する。
+  SUPPORT_URL = { "default" => "https://x.com/sai_developer31" } # ※実際のサポートページURL（単一URL）に変更してください
+  MARKETING_URL = { "default" => "https://dfd977b58.app-ads-txt.com/" } # ※公式サイトURL（単一URL）に変更してください
+  GITHUB_PAGES_BASE_URL = ENV.fetch("GITHUB_PAGES_BASE_URL", "https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME")
+  PRIVACY_POLICY_URL = { "default" => "#{GITHUB_PAGES_BASE_URL}/privacy_policy_en.html" }
+  PRIMARY_CATEGORY = "LIFESTYLE"                  # 例: LIFESTYLE / PRODUCTIVITY / UTILITIES
+  SECONDARY_CATEGORY = "PRODUCTIVITY"             # 任意。不要なら空文字でも可
+  REVIEW_CONTACT_FIRST_NAME = ENV.fetch("APP_REVIEW_FIRST_NAME", "Yui")
+  REVIEW_CONTACT_LAST_NAME = ENV.fetch("APP_REVIEW_LAST_NAME", "Sakamoto")
+  REVIEW_CONTACT_PHONE = ENV.fetch("APP_REVIEW_PHONE", "+81-80-8491-1749")
+  REVIEW_CONTACT_EMAIL = ENV.fetch("APP_REVIEW_EMAIL", "sai.developer31@gmail.com")
+  REVIEW_DEMO_ACCOUNT_REQUIRED = "No"
+  REVIEW_DEMO_ACCOUNT_NOTE = ""
+  REVIEW_NOTES = "This app does not use App Open ads. Full-screen ads are limited to user-triggered interstitial/rewarded placements."
+  APP_REVIEW_INFORMATION = {
+    first_name: REVIEW_CONTACT_FIRST_NAME,
+    last_name: REVIEW_CONTACT_LAST_NAME,
+    phone_number: REVIEW_CONTACT_PHONE,
+    email_address: REVIEW_CONTACT_EMAIL,
+    demo_user: "",
+    demo_password: "",
+    notes: REVIEW_NOTES
+  }
+
+  # ==========================================
+  # 多言語メタデータ定義（新規作成・基本設定用）
+  # ==========================================
+  APP_NAMES = {
+    'ja'      => 'シンプル集中タイマー',
+    'en'      => 'Simple Focus Timer',
+    'ko'      => '심플 집중 타이머',
+    'zh_TW'      => '簡約專注計時器',
+    'zh'      => '简约专注计时器',
+    'de'      => 'Einfacher Fokus-Timer',
+    'es'      => 'Temporizador de Enfoque Simple',
+    'pt'      => 'Timer de Foco Simples',
+    'id'      => 'Timer Fokus Sederhana',
+    'hi'      => 'सिंपल फोकस टाइमर',
+    'vi'      => 'Hẹn giờ tập trung đơn giản',
+    'ru'      => 'Простой таймер фокуса',
+    'ar'      => 'مؤقت تركيز بسيط',
+    'fr'      => 'Minuteur de Concentration Simple',
+    'th'      => 'ตัวจับเวลาโฟกัสแบบเรียบง่าย',
+    'tr'      => 'Basit Odak Zamanlayıcı',
+    'it'      => 'Timer di Concentrazione Semplice',
+    'pl'      => 'Prosty timer skupienia',
+    'nl'      => 'Eenvoudige Focus Timer',
+    'ms'      => 'Pemasa Fokus Ringkas',
+    'tl'      => 'Simpleng Focus Timer',
+    'ur'      => 'سادہ فوکس ٹائمر',
+    'bn'      => 'সহজ ফোকাস টাইমার',
+    'fa'      => 'تایمر تمرکز ساده',
+    'uk'      => 'Простий таймер фокусу',
+    'ro'      => 'Cronometru simplu de concentrare',
+    'cs'      => 'Jednoduchý časovač soustředění',
+    'sv'      => 'Enkel Fokus-timer',
+    'he'      => 'טיימר ריכוז פשוט',
+    'hu'      => 'Egyszerű fókusz időzítő',
+    'el'      => 'Απλός Χρονοδιακόπτης Συγκέντρωσης',
+    'nb'      => 'Enkel Fokus-timer',
+    'da'      => 'Simpel Fokus-timer',
+    'fi'      => 'Yksinkertainen keskittymisajastin',
+    'bg'      => 'Опростен таймер за фокус',
+    'sr'      => 'Једноставан тајмер фокуса',
+    'hr'      => 'Jednostavni fokus timer',
+    'sk'      => 'Jednoduchý časovač sústredenia',
+    'lt'      => 'Paprastas susikaupimo laikmatis',
+    'sl'      => 'Preprost časovnik osredotočenosti',
+    'ca'      => 'Temporitzador de Concentració Simple',
+    'eu'      => 'Foku kronometro sinplea',
+    'gl'      => 'Temporizador de Enfoque Simple',
+    'et'      => 'Lihtne keskendumistaimer',
+    'lv'      => 'Vienkāršs fokusa taimeris',
+    'af'      => 'Eenvoudige Fokus Tydhouer',
+    'sq'      => 'Kohëmatës i thjeshtë për fokus',
+    'mk'      => 'Едноставен тајмер за фокус',
+    'kk'      => 'Қарапайым фокус таймері',
+    'uz'      => 'Oddiy fokus taymeri',
+  }
+
+  SUBTITLES = {
+    'ja'      => '仕事と休憩を切り替えながら、毎日の集中習慣を無理なく続けられるタイマーです。',
+    'en'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'ko'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'zh_TW'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'zh'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'de'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'es'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'pt'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'id'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'hi'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'vi'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'ru'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'ar'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'fr'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'th'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'tr'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'it'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'pl'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'nl'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'ms'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'tl'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'ur'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'bn'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'fa'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'uk'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'ro'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'cs'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'sv'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'he'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'hu'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'el'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'nb'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'da'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'fi'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'bg'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'sr'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'hr'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'sk'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'lt'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'sl'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'ca'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'eu'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'gl'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'et'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'lv'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'af'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'sq'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'mk'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'kk'      => 'Simple focus timer for work-break cycles and daily concentration.',
+    'uz'      => 'Simple focus timer for work-break cycles and daily concentration.',
+  }
+
+  PROMOTIONAL_TEXTS = {
+    'ja'      => '集中と休憩のリズムを整え、毎日の作業効率を高めましょう。',
+    'en'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'ko'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'zh_TW'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'zh'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'de'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'es'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'pt'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'id'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'hi'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'vi'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'ru'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'ar'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'fr'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'th'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'tr'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'it'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'pl'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'nl'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'ms'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'tl'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'ur'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'bn'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'fa'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'uk'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'ro'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'cs'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'sv'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'he'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'hu'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'el'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'nb'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'da'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'fi'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'bg'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'sr'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'hr'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'sk'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'lt'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'sl'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'ca'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'eu'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'gl'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'et'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'lv'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'af'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'sq'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'mk'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'kk'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+    'uz'      => 'Start focused sessions, take balanced breaks, and build a steady routine.',
+  }
+
+  DESCRIPTIONS = {
+    'ja'      => 'シンプル集中タイマーは、仕事と休憩のサイクルを分かりやすく管理できるタイマーアプリです。
+
+- 集中モードと休憩モードをすばやく切り替え
+- 設定から集中時間・休憩時間を自由に調整
+- 一時停止・再開・リセットに対応
+- 通知とバックグラウンド実行を必要に応じて有効化
+- 環境音で集中しやすい作業環境をサポート
+
+バージョン1.0.0は初回リリースです。',
+    'en'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'ko'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'zh_TW'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'zh'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'de'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'es'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'pt'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'id'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'hi'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'vi'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'ru'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'ar'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'fr'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'th'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'tr'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'it'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'pl'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'nl'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'ms'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'tl'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'ur'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'bn'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'fa'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'uk'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'ro'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'cs'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'sv'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'he'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'hu'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'el'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'nb'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'da'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'fi'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'bg'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'sr'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'hr'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'sk'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'lt'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'sl'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'ca'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'eu'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'gl'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'et'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'lv'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'af'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'sq'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'mk'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'kk'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+    'uz'      => 'Simple Focus Timer helps you stay on task with clear work and break cycles.
+
+- Switch between focus and break modes quickly.
+- Customize session lengths in settings.
+- Use pause, resume, and reset controls anytime.
+- Enable notifications and optional background running.
+- Play ambient sound to support concentration.
+
+Version 1.0.0 is the first public release.',
+  }
+
+  KEYWORDS = {
+    'ja'      => 'timer,focus,pomodoro,productivity,work,break',
+    'en'      => 'timer,focus,pomodoro,productivity,work,break',
+    'ko'      => 'timer,focus,pomodoro,productivity,work,break',
+    'zh_TW'      => 'timer,focus,pomodoro,productivity,work,break',
+    'zh'      => 'timer,focus,pomodoro,productivity,work,break',
+    'de'      => 'timer,focus,pomodoro,productivity,work,break',
+    'es'      => 'timer,focus,pomodoro,productivity,work,break',
+    'pt'      => 'timer,focus,pomodoro,productivity,work,break',
+    'id'      => 'timer,focus,pomodoro,productivity,work,break',
+    'hi'      => 'timer,focus,pomodoro,productivity,work,break',
+    'vi'      => 'timer,focus,pomodoro,productivity,work,break',
+    'ru'      => 'timer,focus,pomodoro,productivity,work,break',
+    'ar'      => 'timer,focus,pomodoro,productivity,work,break',
+    'fr'      => 'timer,focus,pomodoro,productivity,work,break',
+    'th'      => 'timer,focus,pomodoro,productivity,work,break',
+    'tr'      => 'timer,focus,pomodoro,productivity,work,break',
+    'it'      => 'timer,focus,pomodoro,productivity,work,break',
+    'pl'      => 'timer,focus,pomodoro,productivity,work,break',
+    'nl'      => 'timer,focus,pomodoro,productivity,work,break',
+    'ms'      => 'timer,focus,pomodoro,productivity,work,break',
+    'tl'      => 'timer,focus,pomodoro,productivity,work,break',
+    'ur'      => 'timer,focus,pomodoro,productivity,work,break',
+    'bn'      => 'timer,focus,pomodoro,productivity,work,break',
+    'fa'      => 'timer,focus,pomodoro,productivity,work,break',
+    'uk'      => 'timer,focus,pomodoro,productivity,work,break',
+    'ro'      => 'timer,focus,pomodoro,productivity,work,break',
+    'cs'      => 'timer,focus,pomodoro,productivity,work,break',
+    'sv'      => 'timer,focus,pomodoro,productivity,work,break',
+    'he'      => 'timer,focus,pomodoro,productivity,work,break',
+    'hu'      => 'timer,focus,pomodoro,productivity,work,break',
+    'el'      => 'timer,focus,pomodoro,productivity,work,break',
+    'nb'      => 'timer,focus,pomodoro,productivity,work,break',
+    'da'      => 'timer,focus,pomodoro,productivity,work,break',
+    'fi'      => 'timer,focus,pomodoro,productivity,work,break',
+    'bg'      => 'timer,focus,pomodoro,productivity,work,break',
+    'sr'      => 'timer,focus,pomodoro,productivity,work,break',
+    'hr'      => 'timer,focus,pomodoro,productivity,work,break',
+    'sk'      => 'timer,focus,pomodoro,productivity,work,break',
+    'lt'      => 'timer,focus,pomodoro,productivity,work,break',
+    'sl'      => 'timer,focus,pomodoro,productivity,work,break',
+    'ca'      => 'timer,focus,pomodoro,productivity,work,break',
+    'eu'      => 'timer,focus,pomodoro,productivity,work,break',
+    'gl'      => 'timer,focus,pomodoro,productivity,work,break',
+    'et'      => 'timer,focus,pomodoro,productivity,work,break',
+    'lv'      => 'timer,focus,pomodoro,productivity,work,break',
+    'af'      => 'timer,focus,pomodoro,productivity,work,break',
+    'sq'      => 'timer,focus,pomodoro,productivity,work,break',
+    'mk'      => 'timer,focus,pomodoro,productivity,work,break',
+    'kk'      => 'timer,focus,pomodoro,productivity,work,break',
+    'uz'      => 'timer,focus,pomodoro,productivity,work,break',
+  }
+
+  # ==========================================
+  # 多言語メタデータ定義（更新時のリリースノート用）
+  # ==========================================
+  RELEASE_NOTES = {
+    'ja'      => 'バージョン1.0.0 - シンプル集中タイマー初回リリース。',
+    'en'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'ko'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'zh_TW'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'zh'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'de'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'es'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'pt'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'id'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'hi'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'vi'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'ru'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'ar'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'fr'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'th'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'tr'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'it'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'pl'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'nl'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'ms'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'tl'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'ur'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'bn'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'fa'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'uk'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'ro'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'cs'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'sv'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'he'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'hu'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'el'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'nb'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'da'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'fi'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'bg'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'sr'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'hr'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'sk'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'lt'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'sl'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'ca'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'eu'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'gl'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'et'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'lv'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'af'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'sq'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'mk'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'kk'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+    'uz'      => 'Version 1.0.0 - First release of Simple Focus Timer.',
+  }
+
+  def validate_metadata_text!(label:, locale:, text:)
+    UI.user_error!("#{locale} の #{label} が空です") if text.to_s.strip.empty?
+    UI.user_error!("#{locale} の #{label} に禁止語句が含まれています") if text.match?(PROHIBITED_PATTERN)
+  end
+
+  def normalize_locale_for_app_store(locale)
+    LOCALE_ALIASES_FOR_APP_STORE.fetch(locale, locale)
+  end
+
+  # 50言語定義を App Store Connect が受理するロケール形式へ正規化する。
+  def build_deliver_localized_map(source_map)
+    normalized = {}
+    source_map.each do |locale, text|
+      asc_locale = normalize_locale_for_app_store(locale)
+      next unless APP_STORE_SUPPORTED_LOCALES.include?(asc_locale)
+
+      normalized[asc_locale] = text
+    end
+    normalized
+  end
+
+  # App Store の subtitle 制限（30文字）に合わせて切り詰める。
+  def truncate_localized_values(source_map, max_length)
+    truncated = {}
+    source_map.each do |locale, text|
+      value = text.to_s
+      if value.length > max_length
+        UI.important("#{locale} の文言を #{max_length} 文字に自動調整しました")
+      end
+      truncated[locale] = value.length > max_length ? value[0, max_length] : value
+    end
+    truncated
+  end
+
+  # アプリ内容に合わせた文言を優先し、未定義ロケールは英語で補完する。
+  def build_content_matched_map(base_map, ja_text:, en_text:)
+    base_map.each_with_object({}) do |(locale, _), acc|
+      acc[locale] = locale == "ja" ? ja_text : en_text
+    end
+  end
+
+  def load_metadata_overrides
+    overrides_path = File.expand_path("./metadata_overrides.json", __dir__)
+    return {} unless File.exist?(overrides_path)
+
+    JSON.parse(File.read(overrides_path))
+  rescue StandardError => e
+    UI.important("metadata_overrides.json の読み込みに失敗したため既定文言を使います: #{e.message}")
+    {}
+  end
+
+  def apply_overrides(base_map, overrides_by_locale)
+    return base_map if overrides_by_locale.nil? || overrides_by_locale.empty?
+
+    base_map.each_with_object({}) do |(locale, text), acc|
+      acc[locale] = overrides_by_locale.fetch(locale, text)
+    end
+  end
+
+  def optimize_ios_metadata_lengths!
+    overrides = load_metadata_overrides
+    effective_subtitles = build_content_matched_map(
+      SUBTITLES,
+      ja_text: "砂時計で集中習慣をシンプルに",
+      en_text: "Simple focus timer with smart breaks"
+    )
+    effective_promotional_texts = build_content_matched_map(
+      PROMOTIONAL_TEXTS,
+      ja_text: "集中と休憩を切り替え、毎日の作業リズムを無理なく整えましょう。",
+      en_text: "Switch between focus and breaks to build a steady daily rhythm."
+    )
+    effective_descriptions = build_content_matched_map(
+      DESCRIPTIONS,
+      ja_text: "シンプル集中タイマーは、仕事と休憩を切り替えながら集中習慣を続けるためのアプリです。\n\n- 集中時間と休憩時間を自由に調整\n- 砂時計アニメーションで残り時間を直感的に確認\n- 通知とバックグラウンド実行に対応\n- 環境音を再生して作業に入りやすい状態をサポート\n\nVersion 1.0.0 は初回リリースです。",
+      en_text: "Simple Focus Timer helps you stay on task by alternating focus sessions and breaks.\n\n- Customize focus and break durations\n- Track remaining time with an intuitive hourglass animation\n- Use notifications with optional background running\n- Play ambient sound to support concentration\n\nVersion 1.0.0 is the first public release."
+    )
+    effective_keywords = build_content_matched_map(
+      KEYWORDS,
+      ja_text: "タイマー,集中,ポモドーロ,作業,休憩,砂時計",
+      en_text: "timer,focus,pomodoro,productivity,work,break"
+    )
+    effective_release_notes = build_content_matched_map(
+      RELEASE_NOTES,
+      ja_text: "Version 1.0.0 - シンプル集中タイマー初回リリース。",
+      en_text: "Version 1.0.0 - First release of Simple Focus Timer."
+    )
+
+    effective_subtitles = apply_overrides(effective_subtitles, overrides["subtitle"])
+    effective_promotional_texts = apply_overrides(
+      effective_promotional_texts,
+      overrides["promotional_text"]
+    )
+    effective_descriptions = apply_overrides(effective_descriptions, overrides["description"])
+    effective_keywords = apply_overrides(effective_keywords, overrides["keywords"])
+    effective_release_notes = apply_overrides(effective_release_notes, overrides["release_notes"])
+
+    @optimized_app_names = truncate_localized_values(APP_NAMES, 30)
+    @optimized_subtitles = truncate_localized_values(effective_subtitles, 30)
+    @optimized_promotional_texts = truncate_localized_values(effective_promotional_texts, 170)
+    @optimized_descriptions = truncate_localized_values(effective_descriptions, 4000)
+    @optimized_keywords = truncate_localized_values(effective_keywords, 100)
+    @optimized_release_notes = truncate_localized_values(effective_release_notes, 4000)
+  end
+
+  # App Store Connect 上の App Information ローカライズを、deliver 対象ロケール分だけ事前作成する。
+  def ensure_app_info_localizations!(localized_names)
+    app = Spaceship::ConnectAPI::App.find(APP_IDENTIFIER)
+    return unless app
+
+    return unless app.respond_to?(:get_app_infos)
+    app_info = app.get_app_infos.first
+    return unless app_info
+
+    existing_locales = app_info.get_app_info_localizations.map(&:locale)
+    missing_locales = localized_names.keys - existing_locales
+    return if missing_locales.empty?
+
+    missing_locales.each do |locale|
+      begin
+        Spaceship::ConnectAPI::AppInfoLocalization.create(
+          app_info_id: app_info.id,
+          locale: locale,
+          name: localized_names.fetch(locale)
+        )
+        UI.success("App Information ローカライズを追加: #{locale}")
+      rescue StandardError => e
+        UI.important("App Information ローカライズ追加に失敗: #{locale} (#{e.message})")
+      end
+    end
+  end
+
+  # 現在の App Store Connect 状態から、deliver 実行可能なロケールを自動選定する。
+  # DELIVER_LANGUAGES が設定されている場合はその値を優先する。
+  def resolve_deliver_languages(candidates)
+    env_languages = ENV["DELIVER_LANGUAGES"].to_s.strip
+    unless env_languages.empty?
+      requested = env_languages.split(",").map(&:strip).reject(&:empty?)
+      filtered = requested.select { |locale| candidates.include?(locale) }
+      return filtered unless filtered.empty?
+    end
+
+    app = Spaceship::ConnectAPI::App.find(APP_IDENTIFIER)
+    return [PRIMARY_LANGUAGE].select { |locale| candidates.include?(locale) } unless app
+
+    enabled = [app.primary_locale].compact
+    if app.respond_to?(:get_app_store_versions)
+      editable_version = app.get_app_store_versions.find do |version|
+        version.respond_to?(:app_store_state) && version.app_store_state == "PREPARE_FOR_SUBMISSION"
+      end || app.get_app_store_versions.first
+
+      if editable_version && editable_version.respond_to?(:get_app_store_version_localizations)
+        enabled.concat(editable_version.get_app_store_version_localizations.map(&:locale))
+      end
+    end
+
+    enabled = enabled.uniq
+    filtered = candidates.select { |locale| enabled.include?(locale) }
+    return filtered unless filtered.empty?
+
+    [PRIMARY_LANGUAGE].select { |locale| candidates.include?(locale) }
+  end
+
+  # App Store Connect APIキーは環境変数経由で受け取り、リポジトリ直置きを避ける。
+  def setup_app_store_connect_api_key!
+    key_id = ENV["APP_STORE_CONNECT_API_KEY_KEY_ID"].to_s.strip
+    issuer_id = ENV["APP_STORE_CONNECT_API_KEY_ISSUER_ID"].to_s.strip
+    key_filepath = ENV["APP_STORE_CONNECT_API_KEY_KEY_FILEPATH"].to_s.strip
+
+    UI.user_error!("APP_STORE_CONNECT_API_KEY_KEY_ID が未設定です") if key_id.empty?
+    UI.user_error!("APP_STORE_CONNECT_API_KEY_ISSUER_ID が未設定です") if issuer_id.empty?
+    UI.user_error!("APP_STORE_CONNECT_API_KEY_KEY_FILEPATH が未設定です") if key_filepath.empty?
+    UI.user_error!("APIキー(.p8)が見つかりません: #{key_filepath}") unless File.exist?(key_filepath)
+
+    app_store_connect_api_key(
+      key_id: key_id,
+      issuer_id: issuer_id,
+      key_filepath: key_filepath,
+      in_house: false
+    )
+  end
+
+  # App Store Connect 上に対象アプリが無い場合は自動で新規作成する。
+  def ensure_app_store_app_exists!
+    existing_app = Spaceship::ConnectAPI::App.find(APP_IDENTIFIER)
+    return if existing_app
+
+    UI.important("App Store Connect に #{APP_IDENTIFIER} が見つからないため、新規作成します。")
+    begin
+      Spaceship::ConnectAPI::App.create(
+        name: APP_NAMES.fetch(PRIMARY_LANGUAGE, APP_NAMES.fetch("en-US")),
+        primary_locale: PRIMARY_LANGUAGE,
+        bundle_id: APP_IDENTIFIER,
+        sku: SKU,
+        platforms: ["IOS"]
+      )
+    rescue StandardError => e
+      UI.user_error!(
+        "App Store Connect でアプリ自動作成に失敗しました。" \
+        "APIキーに apps:CREATE 権限がない可能性があります。先に App Store Connect で #{APP_IDENTIFIER} を手動作成してください。" \
+        " 元エラー: #{e.message}"
+      )
+    end
+    UI.success("App Store Connect に #{APP_IDENTIFIER} を新規作成しました。")
+  end
+
+  # App Store Connect が受理するロケール名に iOS スクリーンショットを正規化する。
+  # 未対応ロケールはアップロード対象から除外する。
+  def normalize_ios_screenshot_locales!
+    return unless Dir.exist?(IOS_SCREENSHOTS_DIR)
+
+    locale_aliases = {
+      "ar" => "ar-SA",
+      "it-IT" => "it",
+      "pl-PL" => "pl",
+      "tr-TR" => "tr",
+      "nb" => "no"
+    }
+    allowed_locales = %w[
+      ar-SA ca cs da de-DE el en-AU en-CA en-GB en-US es-ES es-MX fi
+      fr-CA fr-FR he hi hr hu id it ja ko ms nl-NL no pl pt-BR pt-PT
+      ro ru sk sv th tr uk vi zh-Hans zh-Hant
+    ]
+
+    Dir.children(IOS_SCREENSHOTS_DIR).each do |entry|
+      src = File.join(IOS_SCREENSHOTS_DIR, entry)
+      next unless File.directory?(src)
+
+      normalized = locale_aliases.fetch(entry, entry)
+      unless allowed_locales.include?(normalized)
+        UI.important("iOSスクショ除外: #{entry}（App Store非対応ロケール）")
+        FileUtils.rm_rf(src)
+        next
+      end
+
+      next if normalized == entry
+
+      dest = File.join(IOS_SCREENSHOTS_DIR, normalized)
+      FileUtils.mkdir_p(dest)
+      Dir.glob(File.join(src, "*.png")).sort.each do |png|
+        FileUtils.mv(png, File.join(dest, File.basename(png)), force: true)
+      end
+      FileUtils.rm_rf(src)
+    end
+  end
+
+  # 申請用メタデータを store_metadata/[locale]/ に自動出力
+  def export_store_metadata_outputs!
+    optimize_ios_metadata_lengths!
+    FileUtils.mkdir_p(STORE_METADATA_DIR)
+    rows = []
+    rows << "# Store Metadata (Auto Generated)"
+    rows << ""
+    rows << "| Locale | App Name | Subtitle / Short Description |"
+    rows << "|---|---|---|"
+
+    APP_NAMES.keys.each do |locale|
+      app_name = @optimized_app_names.fetch(locale)
+      subtitle = @optimized_subtitles.fetch(locale)
+      promotional_text = @optimized_promotional_texts.fetch(locale)
+      description = @optimized_descriptions.fetch(locale)
+      keywords = @optimized_keywords.fetch(locale)
+      release_notes = @optimized_release_notes.fetch(locale)
+
+      validate_metadata_text!(label: "app_name", locale: locale, text: app_name)
+      validate_metadata_text!(label: "subtitle", locale: locale, text: subtitle)
+      validate_metadata_text!(label: "promotional_text", locale: locale, text: promotional_text)
+      validate_metadata_text!(label: "full_description", locale: locale, text: description)
+      validate_metadata_text!(label: "keywords", locale: locale, text: keywords)
+      validate_metadata_text!(label: "release_notes", locale: locale, text: release_notes)
+
+      if subtitle.length < 30 || subtitle.length > 80
+        UI.important("#{locale} の subtitle は 30-80 文字推奨です（現在: #{subtitle.length}）")
+      end
+
+      locale_dir = File.join(STORE_METADATA_DIR, locale)
+      FileUtils.mkdir_p(locale_dir)
+      File.write(File.join(locale_dir, "app_name.txt"), app_name)
+      File.write(File.join(locale_dir, "subtitle.txt"), subtitle)
+      File.write(File.join(locale_dir, "promotional_text.txt"), promotional_text)
+      File.write(File.join(locale_dir, "short_description.txt"), subtitle)
+      File.write(File.join(locale_dir, "full_description.txt"), description)
+      File.write(File.join(locale_dir, "keywords.txt"), keywords)
+      File.write(File.join(locale_dir, "release_notes.txt"), release_notes)
+      File.write(File.join(locale_dir, "privacy_policy_url.txt"), PRIVACY_POLICY_URL.fetch("default"))
+      File.write(File.join(locale_dir, "support_url.txt"), SUPPORT_URL.fetch("default"))
+      File.write(File.join(locale_dir, "marketing_url.txt"), MARKETING_URL.fetch("default"))
+      File.write(File.join(locale_dir, "primary_category.txt"), PRIMARY_CATEGORY)
+      File.write(File.join(locale_dir, "secondary_category.txt"), SECONDARY_CATEGORY)
+      File.write(File.join(locale_dir, "copyright.txt"), COPYRIGHT)
+      File.write(File.join(locale_dir, "app_identifier.txt"), APP_IDENTIFIER)
+      File.write(File.join(locale_dir, "sku.txt"), SKU)
+      File.write(File.join(locale_dir, "primary_language.txt"), PRIMARY_LANGUAGE)
+
+      rows << "| #{locale} | #{app_name} | #{subtitle.gsub('|', '\\|')} |"
+    end
+
+    ios_submission_dir = File.join(STORE_METADATA_DIR, "_submission", "ios")
+    FileUtils.mkdir_p(ios_submission_dir)
+    File.write(File.join(ios_submission_dir, "review_contact_first_name.txt"), REVIEW_CONTACT_FIRST_NAME)
+    File.write(File.join(ios_submission_dir, "review_contact_last_name.txt"), REVIEW_CONTACT_LAST_NAME)
+    File.write(File.join(ios_submission_dir, "review_contact_phone.txt"), REVIEW_CONTACT_PHONE)
+    File.write(File.join(ios_submission_dir, "review_contact_email.txt"), REVIEW_CONTACT_EMAIL)
+    File.write(File.join(ios_submission_dir, "review_demo_account_required.txt"), REVIEW_DEMO_ACCOUNT_REQUIRED)
+    File.write(File.join(ios_submission_dir, "review_demo_account_note.txt"), REVIEW_DEMO_ACCOUNT_NOTE)
+    File.write(File.join(ios_submission_dir, "review_notes.txt"), REVIEW_NOTES)
+    File.write(File.join(ios_submission_dir, "submission_checklist.txt"), <<~TEXT)
+      [iOS Submission Checklist]
+      - Verify screenshots for all locales.
+      - Confirm App Privacy answers match implementation (AdMob / Tracking / Diagnostics).
+      - Confirm Age Rating questionnaire.
+      - Confirm Export Compliance and Content Rights.
+      - Confirm review contact values.
+    TEXT
+
+    File.write(README_STORE_PATH, rows.join("\n") + "\n")
+  end
+
+  # ------------------------------------------
+  # ⓪ メタデータ生成専用レーン（アップロードなし）
+  # ------------------------------------------
+  desc "store_metadata と README_STORE.md を生成（アップロードなし）"
+  lane :generate_metadata_only do
+    UI.success("store_metadata と README_STORE.md を生成しました（アップロードなし）。")
+  end
+
+  # ------------------------------------------
+  # ① 統合アップロードレーン（全メタデータを常に更新）
+  # ------------------------------------------
+  desc "全メタデータを更新し、必要時のみスクリーンショットをアップロードします"
+  lane :upload_all do
+    setup_app_store_connect_api_key!
+    ensure_app_store_app_exists!
+    include_screenshots = ENV.fetch("FASTLANE_INCLUDE_SCREENSHOTS", "false") == "true"
+    normalize_ios_screenshot_locales! if include_screenshots
+    optimize_ios_metadata_lengths!
+    localized_names = build_deliver_localized_map(@optimized_app_names)
+    localized_subtitles = build_deliver_localized_map(@optimized_subtitles)
+    localized_promotional_texts = build_deliver_localized_map(@optimized_promotional_texts)
+    localized_descriptions = build_deliver_localized_map(@optimized_descriptions)
+    localized_keywords = build_deliver_localized_map(@optimized_keywords)
+    localized_release_notes = build_deliver_localized_map(@optimized_release_notes)
+    deliver_languages = resolve_deliver_languages(localized_names.keys)
+    ensure_app_info_localizations!(localized_names)
+    deliver(
+      app_identifier: APP_IDENTIFIER,
+      submit_for_review: false,
+      skip_binary_upload: true,
+      skip_screenshots: !include_screenshots,
+      overwrite_screenshots: include_screenshots,
+      screenshots_path: "../screenshots/ios", # FlutterプロジェクトのルートにあるiOSスクショフォルダを指定
+      # app name は既存アプリ名との衝突で失敗しやすいため、既存値を維持して他メタデータを更新する。
+      subtitle: localized_subtitles,
+      promotional_text: localized_promotional_texts,
+      description: localized_descriptions,
+      keywords: localized_keywords,
+      release_notes: localized_release_notes,
+      app_review_information: APP_REVIEW_INFORMATION,
+      
+      # 共通のメタデータ
+      copyright: COPYRIGHT,
+      support_url: SUPPORT_URL,
+      marketing_url: MARKETING_URL,
+      privacy_url: PRIVACY_POLICY_URL,
+      # price_tier: PRICE_TIER, # APIの仕様変更によりエラーになるためコメントアウト
+      force: true, # HTMLプレビューの確認プロンプトをスキップして自動アップロードする
+      precheck_include_in_app_purchases: false, # APIキー認証時の事前チェックエラーを回避
+      ignore_language_directory_validation: true, # 正規化後も未知ロケールが残っても失敗しないようにする
+      languages: deliver_languages,
+    )
+  end
+
+  # 互換用エイリアス（既存コマンドを壊さないため残す）
+  lane :upload_new do
+    upload_all
+  end
+
+  lane :upload_update do
+    upload_all
+  end
+end

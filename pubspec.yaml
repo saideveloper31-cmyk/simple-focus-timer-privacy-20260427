@@ -1,0 +1,47 @@
+name: daily_focus_timer
+description: "Flutter テンプレートアプリ（広告・多言語化の最小構成）。"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0' #
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  intl: ^0.20.2
+
+  google_mobile_ads: ^7.0.0
+  app_tracking_transparency: ^2.0.6+1
+  
+  url_launcher: ^6.3.1
+  shared_preferences: ^2.5.5
+  flutter_local_notifications: ^21.0.0
+  just_audio: ^0.10.5
+  audio_session: ^0.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# 💡 flutter セクションの直下に generate を配置
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/audio/ambient.mp3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/app_icon/app_icon_1024.png
+  remove_alpha_ios: true

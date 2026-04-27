@@ -1,0 +1,5 @@
+app_identifier("com.sai.timer") # 実際のバンドルIDに変更してください
+apple_id("yui.sakamoto0124@icloud.com") # 実際のApple ID（メールアドレス）に変更してください
+
+# For more information about the Appfile, see:
+#     https://docs.fastlane.tools/advanced/#appfile

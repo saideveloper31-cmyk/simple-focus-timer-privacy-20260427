@@ -1,0 +1,64 @@
+{
+  "@@locale": "id",
+  "menuHowToUse": "Cara menggunakan",
+  "menuRecommendedApps": "Aplikasi Rekomendasi",
+  "cancel": "Batal",
+  "howToUse1Title": "1. Tambahkan pencapaian",
+  "howToUse1Desc": "Catat pencapaian Anda menggunakan tombol '+' di kanan bawah layar beranda.\nAnda dapat memilih judul, tanggal, catatan, serta foto, warna, dan bentuk trofi.",
+  "howToUse2Title": "2. Atur ulang trofi",
+  "howToUse2Desc": "Anda dapat memindahkan trofi di rak ke posisi mana pun dengan 'tekan lama' dan 'seret'.\nAnda juga dapat mengurutkan semuanya dari 'Urutkan' di kanan atas layar.",
+  "howToUse3Title": "3. Bagikan ke SNS",
+  "howToUse3Desc": "Ketuk trofi yang dihias untuk membuka layar detail dan bagikan di 𝕏, LINE, dll.\nAnda juga dapat menyimpan dan membagikan seluruh rak sebagai gambar dari ikon kamera.",
+  "howToUse4Title": "4. Sesuaikan kategori",
+  "howToUse4Desc": "Anda dapat membuat kategori asli Anda sendiri dari tombol 'Edit' di 'Kategori' pada layar tambah trofi.\nPilih ikon dan warna favorit Anda!",
+  "categoryWork": "Pekerjaan",
+  "categoryPrivate": "Pribadi",
+  "skip": "Jeda",
+  "next": "Mulai",
+  "appPromoOpenError": "Tidak dapat membuka halaman toko.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Timer Fokus Sederhana",
+  "notificationFinishedToBreakBody": "Mari kita istirahat sejenak.",
+  "notificationFinishedToFocusBody": "Mari mulai sesi fokus berikutnya.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Timer Fokus Sederhana"
+}

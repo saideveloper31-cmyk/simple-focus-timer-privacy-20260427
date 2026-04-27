@@ -1,0 +1,64 @@
+{
+  "@@locale": "el",
+  "menuHowToUse": "Τρόπος χρήσης",
+  "menuRecommendedApps": "Προτεινόμενες εφαρμογές",
+  "cancel": "Ματαίωση",
+  "howToUse1Title": "1. Προσθέστε ένα επίτευγμα",
+  "howToUse1Desc": "Καταγράψτε τι πετύχατε ή τι σας έκανε χαρούμενους χρησιμοποιώντας το κουμπί '+' κάτω δεξιά στην επάνω οθόνη.\nΜπορείτε να επιλέξετε τον τίτλο, την ημερομηνία, το σημείωμα, καθώς και μια φωτογραφία και το χρώμα και το σχήμα του τροπαίου.",
+  "howToUse2Title": "2. Αναδιάταξη τροπαίων",
+  "howToUse2Desc": "Μπορείτε να μετακινήσετε τα τρόπαια που εμφανίζονται στο ράφι σε οποιαδήποτε θέση «πατώντας παρατεταμένα» και «σύροντάς τα».\nΜπορείτε επίσης να τα ταξινομήσετε όλα ταυτόχρονα από το 'Sort' στην επάνω δεξιά γωνία της οθόνης.",
+  "howToUse3Title": "3. Κοινή χρήση στο SNS",
+  "howToUse3Desc": "Πατήστε ένα διακοσμημένο τρόπαιο για να ανοίξετε την οθόνη λεπτομερειών και να το μοιραστείτε στο 𝕏 (πρώην Twitter), LINE κ.λπ.\nΜπορείτε επίσης να αποθηκεύσετε και να μοιραστείτε ολόκληρο το ράφι ως εικόνα από το εικονίδιο της κάμερας στην επάνω δεξιά γωνία της επάνω οθόνης.",
+  "howToUse4Title": "4. Προσαρμογή κατηγοριών",
+  "howToUse4Desc": "Μπορείτε να δημιουργήσετε τις δικές σας πρωτότυπες κατηγορίες από το κουμπί «Επεξεργασία» στην «Κατηγορία» στην οθόνη προσθήκης τροπαίων.\nΕπιλέξτε τα αγαπημένα σας εικονίδια και χρώματα και απολαύστε την οργάνωση!",
+  "categoryWork": "Εργασία",
+  "categoryPrivate": "Ιδιωτικός",
+  "skip": "Παύση",
+  "next": "Έναρξη",
+  "appPromoOpenError": "Δεν ήταν δυνατό το άνοιγμα της σελίδας καταστήματος.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Απλός Χρονοδιακόπτης Συγκέντρωσης",
+  "notificationFinishedToBreakBody": "Ας κάνουμε ένα διάλειμμα.",
+  "notificationFinishedToFocusBody": "Ας ξεκινήσουμε την επόμενη συνεδρία συγκέντρωσης.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Απλός Χρονοδιακόπτης Συγκέντρωσης"
+}

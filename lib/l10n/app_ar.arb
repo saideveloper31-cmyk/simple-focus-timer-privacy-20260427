@@ -1,0 +1,64 @@
+{
+  "@@locale": "ar",
+  "menuHowToUse": "كيفية الاستخدام",
+  "menuRecommendedApps": "التطبيقات الموصى بها",
+  "cancel": "يلغي",
+  "howToUse1Title": "1. أضف إنجازًا",
+  "howToUse1Desc": "قم بتسجيل ما حققته أو ما جعلك سعيدًا باستخدام الزر \"+\" الموجود في أسفل يمين الشاشة العلوية.\nيمكنك اختيار العنوان والتاريخ والمذكرة وكذلك الصورة ولون وشكل الكأس.",
+  "howToUse2Title": "2. إعادة ترتيب الجوائز",
+  "howToUse2Desc": "يمكنك نقل الجوائز المعروضة على الرف إلى أي موضع عن طريق \"الضغط عليها لفترة طويلة\" و\"سحبها\".\nيمكنك أيضًا فرزها جميعًا مرة واحدة من \"الفرز\" الموجود أعلى يمين الشاشة.",
+  "howToUse3Title": "3. شارك على SNS",
+  "howToUse3Desc": "اضغط على كأس مزخرف لفتح شاشة التفاصيل ومشاركتها على 𝕏 (Twitter سابقًا)، LINE، وما إلى ذلك.\nيمكنك أيضًا حفظ الرف بأكمله ومشاركته كصورة من أيقونة الكاميرا الموجودة في أعلى يمين الشاشة العلوية.",
+  "howToUse4Title": "4. تخصيص الفئات",
+  "howToUse4Desc": "يمكنك إنشاء فئاتك الأصلية من خلال زر \"تعديل\" في \"الفئة\" على شاشة إضافة الكأس.\nاختر الأيقونات والألوان المفضلة لديك واستمتع بالتنظيم!",
+  "categoryWork": "عمل",
+  "categoryPrivate": "خاص",
+  "skip": "إيقاف مؤقت",
+  "next": "ابدأ",
+  "appPromoOpenError": "لا يمكن فتح صفحة المتجر.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "مؤقت تركيز بسيط",
+  "notificationFinishedToBreakBody": "لنأخذ استراحة.",
+  "notificationFinishedToFocusBody": "لنبدأ جلسة التركيز التالية.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "مؤقت تركيز بسيط"
+}

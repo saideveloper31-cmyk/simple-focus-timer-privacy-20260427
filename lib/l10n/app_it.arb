@@ -1,0 +1,64 @@
+{
+  "@@locale": "it",
+  "menuHowToUse": "Come usare",
+  "menuRecommendedApps": "App consigliate",
+  "cancel": "Annulla",
+  "howToUse1Title": "1. Aggiungi un obiettivo",
+  "howToUse1Desc": "Registra ciò che hai raggiunto o ciò che ti ha reso felice utilizzando il pulsante \"+\" in basso a destra nella schermata in alto.\nÈ possibile scegliere il titolo, la data, il promemoria, nonché una foto e il colore e la forma del trofeo.",
+  "howToUse2Title": "2. Riorganizza i trofei",
+  "howToUse2Desc": "Puoi spostare i trofei visualizzati sullo scaffale in qualsiasi posizione \"premendoli a lungo\" e \"trascinandoli\".\nPuoi anche ordinarli tutti in una volta da \"Ordina\" in alto a destra dello schermo.",
+  "howToUse3Title": "3. Condividi su SNS",
+  "howToUse3Desc": "Tocca un trofeo decorato per aprire la schermata dei dettagli e condividerlo su (ex Twitter), LINE, ecc.\nPuoi anche salvare e condividere l'intero ripiano come immagine dall'icona della fotocamera in alto a destra dello schermo in alto.",
+  "howToUse4Title": "Personalizza le categorie",
+  "howToUse4Desc": "Puoi creare le tue categorie originali dal pulsante \"Modifica\" in \"Categoria\" nella schermata Aggiungi trofeo.\nScegli le tue icone e i tuoi colori preferiti e divertiti a organizzarti!",
+  "categoryWork": "Lavoro",
+  "categoryPrivate": "Privata",
+  "skip": "Metti in pausa",
+  "next": "Avvia",
+  "appPromoOpenError": "Impossibile aprire la pagina dello store.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Timer di Concentrazione Semplice",
+  "notificationFinishedToBreakBody": "Facciamo una pausa.",
+  "notificationFinishedToFocusBody": "Iniziamo la prossima sessione di concentrazione.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Timer di Concentrazione Semplice"
+}

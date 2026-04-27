@@ -1,0 +1,64 @@
+{
+  "@@locale": "fi",
+  "menuHowToUse": "Kuinka käyttää",
+  "menuRecommendedApps": "Suositellut sovellukset",
+  "cancel": "Peruuttaa",
+  "howToUse1Title": "1. Lisää saavutus",
+  "howToUse1Desc": "Tallenna saavutuksesi tai mikä teki sinut onnelliseksi käyttämällä +-painiketta ylänäytön oikeassa alakulmassa.\nVoit valita palkinnon otsikon, päivämäärän, muistion sekä valokuvan sekä värin ja muodon.",
+  "howToUse2Title": "2. Järjestä palkinnot uudelleen",
+  "howToUse2Desc": "Voit siirtää hyllyllä näkyviä palkintoja mihin tahansa asentoon painamalla niitä pitkään ja vetämällä niitä.\nVoit myös lajitella ne kaikki kerralla näytön oikeassa yläkulmassa olevasta Lajittele-kohdasta.",
+  "howToUse3Title": "3. Jaa SNS:ssä",
+  "howToUse3Desc": "Napauta koristeltua pokaalia avataksesi tietoruudun ja jakaaksesi sen 𝕏 (entinen Twitter), LINE-palvelussa jne.\nVoit myös tallentaa ja jakaa koko hyllyn kuvana ylänäytön oikeassa yläkulmassa olevasta kamerakuvakkeesta.",
+  "howToUse4Title": "4. Muokkaa luokkia",
+  "howToUse4Desc": "Voit luoda omia alkuperäisiä luokkiasi \"Muokkaa\"-painikkeella 'Category'-kohdassa Lisää pokaali -näytössä.\nValitse suosikkikuvakkeet ja -värit ja nauti järjestämisestä!",
+  "categoryWork": "Työ",
+  "categoryPrivate": "Yksityinen",
+  "skip": "Tauko",
+  "next": "Aloita",
+  "appPromoOpenError": "Kauppasivua ei voitu avata.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Yksinkertainen keskittymisajastin",
+  "notificationFinishedToBreakBody": "Pidetään tauko.",
+  "notificationFinishedToFocusBody": "Aloitetaan seuraava keskittymisjakso.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Yksinkertainen keskittymisajastin"
+}

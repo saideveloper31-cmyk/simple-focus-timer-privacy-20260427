@@ -1,0 +1,64 @@
+{
+  "@@locale": "cs",
+  "menuHowToUse": "Jak užívat",
+  "menuRecommendedApps": "Doporučené aplikace",
+  "cancel": "Zrušit",
+  "howToUse1Title": "1. Přidat úspěch",
+  "howToUse1Desc": "Zaznamenejte, čeho jste dosáhli nebo co vás potěšilo, pomocí tlačítka „+“ v pravém dolním rohu horní obrazovky.\nMůžete si vybrat název, datum, poznámku, stejně jako fotografii a barvu a tvar trofeje.",
+  "howToUse2Title": "2. Uspořádejte trofeje",
+  "howToUse2Desc": "Trofeje zobrazené na polici můžete přesunout do libovolné polohy „dlouhým stisknutím“ a „přetažením“.\nMůžete je také třídit najednou z „Seřadit“ v pravém horním rohu obrazovky.",
+  "howToUse3Title": "3. Sdílet na SNS",
+  "howToUse3Desc": "Klepnutím na vyzdobenou trofej otevřete obrazovku s podrobnostmi a sdílejte ji na adrese (dříve Twitter), ŘÁDKU ATD.\nMůžete také uložit a sdílet celou polici jako obrázek z ikony kamery v pravém horním rohu horní obrazovky.",
+  "howToUse4Title": "4. Přizpůsobení kategorií",
+  "howToUse4Desc": "Vlastní originální kategorie si můžete vytvořit pomocí tlačítka „Upravit“ v části „Kategorie“ na obrazovce přidání trofeje.\nVyberte si své oblíbené ikony a barvy a užijte si organizování!",
+  "categoryWork": "práce",
+  "categoryPrivate": "Soukromý",
+  "skip": "Pozastavit",
+  "next": "Spustit",
+  "appPromoOpenError": "Stránku obchodu se nepodařilo otevřít.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Jednoduchý časovač soustředění",
+  "notificationFinishedToBreakBody": "Dejme si přestávku.",
+  "notificationFinishedToFocusBody": "Spusťme další soustředěnou relaci.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Jednoduchý časovač soustředění"
+}

@@ -1,0 +1,64 @@
+{
+  "@@locale": "sk",
+  "menuHowToUse": "Ako používať",
+  "menuRecommendedApps": "Odporúčané aplikácie",
+  "cancel": "Zrušiť",
+  "howToUse1Title": "1. Pridajte úspech",
+  "howToUse1Desc": "Zaznamenajte si, čo ste dosiahli alebo čo vám urobilo radosť, pomocou tlačidla „+“ v pravej dolnej časti obrazovky.\nMôžete si vybrať názov, dátum, poznámku, ako aj fotografiu a farbu a tvar trofeje.",
+  "howToUse2Title": "2. Preusporiadajte trofeje",
+  "howToUse2Desc": "Trofeje zobrazené na poličke môžete presunúť na ľubovoľnú pozíciu ich „dlhým stlačením“ a „potiahnutím“.\nMôžete ich tiež zoradiť všetky naraz pomocou položky „Zoradiť“ v pravej hornej časti obrazovky.",
+  "howToUse3Title": "3. Zdieľajte na SNS",
+  "howToUse3Desc": "Klepnutím na ozdobenú trofej otvorte obrazovku s podrobnosťami a zdieľajte ju na 𝕏 (predtým Twitter), LINE atď.\nMôžete tiež uložiť a zdieľať celú poličku ako obrázok pomocou ikony fotoaparátu v pravej hornej časti obrazovky.",
+  "howToUse4Title": "4. Prispôsobte kategórie",
+  "howToUse4Desc": "Môžete si vytvoriť svoje vlastné originálne kategórie pomocou tlačidla „Upraviť“ v časti „Kategória“ na obrazovke pridania trofeje.\nVyberte si svoje obľúbené ikony a farby a užite si organizáciu!",
+  "categoryWork": "Práca",
+  "categoryPrivate": "Súkromné",
+  "skip": "Pozastaviť",
+  "next": "Spustiť",
+  "appPromoOpenError": "Nepodarilo sa otvoriť stránku obchodu.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Jednoduchý časovač sústredenia",
+  "notificationFinishedToBreakBody": "Dajme si prestávku.",
+  "notificationFinishedToFocusBody": "Začnime ďalšiu sústredenú reláciu.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Jednoduchý časovač sústredenia"
+}

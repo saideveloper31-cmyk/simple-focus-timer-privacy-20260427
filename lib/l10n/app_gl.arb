@@ -1,0 +1,64 @@
+{
+  "@@locale": "gl",
+  "menuHowToUse": "Como usar",
+  "menuRecommendedApps": "Aplicacións recomendadas",
+  "cancel": "Cancelar",
+  "howToUse1Title": "1. Engade un logro",
+  "howToUse1Desc": "Grava o que conseguiches ou o que te fixo feliz usando o botón \"+\" na parte inferior dereita da pantalla superior.\nPodes escoller o título, a data, a nota, así como unha foto e a cor e a forma do trofeo.",
+  "howToUse2Title": "2. Reorganizar os trofeos",
+  "howToUse2Desc": "Podes mover os trofeos que se amosan na estantería a calquera posición premendo durante moito tempo e arrastrándoos.\nTamén pode ordenalos todos á vez desde \"Ordenar\" na parte superior dereita da pantalla.",
+  "howToUse3Title": "3. Compartir en SNS",
+  "howToUse3Desc": "Toca un trofeo decorado para abrir a pantalla de detalles e compárteo en 𝕏 (anteriormente Twitter), LINE, etc.\nTamén podes gardar e compartir todo o andel como imaxe desde a icona da cámara situada na parte superior dereita da pantalla superior.",
+  "howToUse4Title": "4. Personaliza categorías",
+  "howToUse4Desc": "Podes crear as túas propias categorías orixinais desde o botón \"Editar\" en \"Categoría\" na pantalla de engadir trofeos.\nEscolle as túas iconas e cores favoritas e disfruta de organizalas!",
+  "categoryWork": "Traballo",
+  "categoryPrivate": "Privado",
+  "skip": "Pausar",
+  "next": "Comezar",
+  "appPromoOpenError": "Non se puido abrir a páxina da tenda.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Temporizador de Enfoque Simple",
+  "notificationFinishedToBreakBody": "Imos facer unha pausa.",
+  "notificationFinishedToFocusBody": "Imos comezar a seguinte sesión de enfoque.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Temporizador de Enfoque Simple"
+}

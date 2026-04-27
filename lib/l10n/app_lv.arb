@@ -1,0 +1,64 @@
+{
+  "@@locale": "lv",
+  "menuHowToUse": "Kā lietot",
+  "menuRecommendedApps": "Ieteicamās lietotnes",
+  "cancel": "Atcelt",
+  "howToUse1Title": "1. Pievienojiet sasniegumu",
+  "howToUse1Desc": "Ierakstiet sasniegto vai to, kas jūs iepriecināja, izmantojot pogu “+” augšējā ekrāna apakšējā labajā stūrī.\nJūs varat izvēlēties trofejas nosaukumu, datumu, piezīmi, kā arī fotoattēlu un krāsu un formu.",
+  "howToUse2Title": "2. Pārkārtojiet trofejas",
+  "howToUse2Desc": "Plauktā izliktās trofejas var pārvietot uz jebkuru pozīciju, 'ilgi nospiežot' un 'velkot' tās.\nVarat arī kārtot tos visus uzreiz ekrāna augšējā labajā stūrī sadaļā Kārtot.",
+  "howToUse3Title": "3. Kopīgojiet pakalpojumā SNS",
+  "howToUse3Desc": "Pieskarieties dekorētai trofejai, lai atvērtu detalizētas informācijas ekrānu un kopīgotu to pakalpojumos 𝕏 (iepriekš Twitter), LINE utt.\nVarat arī saglabāt un kopīgot visu plauktu kā attēlu, izmantojot kameras ikonu augšējā ekrāna augšējā labajā stūrī.",
+  "howToUse4Title": "4. Pielāgojiet kategorijas",
+  "howToUse4Desc": "Varat izveidot savas sākotnējās kategorijas, noklikšķinot uz pogas Rediģēt sadaļā Kategorija trofejas pievienošanas ekrānā.\nIzvēlieties savas iecienītākās ikonas un krāsas un izbaudiet organizēšanu!",
+  "categoryWork": "Darbs",
+  "categoryPrivate": "Privāts",
+  "skip": "Pauzēt",
+  "next": "Sākt",
+  "appPromoOpenError": "Nevarēja atvērt veikala lapu.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Vienkāršs fokusa taimeris",
+  "notificationFinishedToBreakBody": "Paņemsim nelielu pauzi.",
+  "notificationFinishedToFocusBody": "Sāksim nākamo fokusa sesiju.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Vienkāršs fokusa taimeris"
+}

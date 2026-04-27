@@ -1,0 +1,64 @@
+{
+  "@@locale": "et",
+  "menuHowToUse": "Kuidas kasutada",
+  "menuRecommendedApps": "Soovitatavad rakendused",
+  "cancel": "Tühista",
+  "howToUse1Title": "1. Lisage saavutus",
+  "howToUse1Desc": "Salvestage saavutatu või see, mis teid õnnelikuks tegi, kasutades ülemise ekraani paremas alanurgas olevat nuppu +.\nSaate valida tiitli, kuupäeva, memo, aga ka foto ning karika värvi ja kuju.",
+  "howToUse2Title": "2. Korraldage trofeed ümber",
+  "howToUse2Desc": "Riiulil kuvatud trofeed saate neid pikalt vajutades ja lohistades igasse kohta liigutada.\nSamuti saate neid kõiki korraga sortida ekraani paremas ülanurgas olevas jaotises „Sordi”.",
+  "howToUse3Title": "3. Jagage SNS-is",
+  "howToUse3Desc": "Puudutage kaunistatud karikat, et avada üksikasjade ekraan ja jagada seda teenuses 𝕏 (endine Twitter), LINE jne.\nSamuti saate kogu riiulit pildina salvestada ja jagada ülemise ekraani paremas ülanurgas oleva kaameraikooni abil.",
+  "howToUse4Title": "4. Kohandage kategooriaid",
+  "howToUse4Desc": "Saate luua oma algsed kategooriad trofee lisamise ekraanil jaotises \"Kategooria\" oleva nupu \"Muuda\" abil.\nValige oma lemmikikoonid ja -värvid ning nautige korraldamist!",
+  "categoryWork": "Töö",
+  "categoryPrivate": "Privaatne",
+  "skip": "Paus",
+  "next": "Alusta",
+  "appPromoOpenError": "Poe lehte ei saanud avada.",
+  "screenshotCatchcopy": "集中と休憩を、ひとつのタイマーでシンプルに。",
+  "menuSettings": "Settings",
+  "settingsTitle": "Settings",
+  "settingsPreset255": "25 / 5",
+  "settingsPreset5010": "50 / 10",
+  "settingsPreset153": "15 / 3",
+  "settingsFocusMinutes": "Focus duration: {minutes} min",
+  "@settingsFocusMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBreakMinutes": "Break duration: {minutes} min",
+  "@settingsBreakMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsEnableNotifications": "Enable notifications",
+  "settingsEnableBackground": "Keep running in background",
+  "settingsEnableAmbientSound": "Ambient sound",
+  "notificationRunningFocusTitle": "Focus Session",
+  "notificationRunningBreakTitle": "Break Session",
+  "notificationRunningBody": "Remaining {time}",
+  "@notificationRunningBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFinishedTitle": "Lihtne keskendumistaimer",
+  "notificationFinishedToBreakBody": "Teeme pausi.",
+  "notificationFinishedToFocusBody": "Alustame järgmist keskendumisseanssi.",
+  "settingsHourglassAppearance": "Hourglass appearance",
+  "settingsHourglassClassic": "Classic",
+  "settingsHourglassModern": "Modern",
+  "settingsTimerAppearance": "Timer appearance",
+  "settingsTimerDigital": "Digital",
+  "settingsTimerRing": "Ring",
+  "appTitle": "Lihtne keskendumistaimer"
+}

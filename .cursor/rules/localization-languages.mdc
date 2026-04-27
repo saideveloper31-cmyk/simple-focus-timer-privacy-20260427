@@ -1,0 +1,34 @@
+# 多言語対応ルール（必須）
+
+- **新規アプリ開発の全体手順・依頼フォーマット・完了報告の型**は `prompts/flutter_store_release_prompt.md` を正とする。フォルダ構成・main の役割は `new-app-development.mdc` に従う。
+- 既定対応言語は50言語: ja, en, zh-Hans, zh-Hant, ko, es-ES, de-DE, pt-BR, id, hi, vi, ru, ar, fr-FR, th, tr-TR, it-IT, pl-PL, nl-NL, ms, tl, ur, bn, fa, uk, ro, cs, sv, he, hu, el, nb, da, fi, bg, sr, hr, sk, lt, sl, ca, eu, gl, et, lv, af, sq, mk, kk, uz。
+- `lib/l10n/app_*.arb` のキー集合・キー数は全言語で一致させる。
+- 言語追加時は `Info.plist` の `CFBundleLocalizations`、`ios/Runner/*.lproj/InfoPlist.strings`、スクリーンショット/fastlane のロケール定義も同時更新する。
+- フォールバック言語は `en` を維持する。
+
+## 多言語レイアウト品質（必須）
+- 主要導線文言（メニュー・ボタン・キャッチコピー）は長文言語を前提に折り返し可能なレイアウトにする。
+- ボタン文言は1行固定にせず、`softWrap` と中央揃えを維持して視認性を確保する。
+- メニュー項目は長文言語向けに2行許容（必要に応じて省略）を基本とする。
+- RTL 言語（ar/he）での表示崩れ（見切れ・重なり・操作不能）を防ぐ。
+
+## ストアメタデータ品質（必須）
+- ストア文字数制限は Fastlane の自動最適化（上限超過時トリム）で担保し、提出失敗を防ぐ。
+- 多言語文言やFastlane定義を更新したら、`cd ios && fastlane ios generate_metadata_only` と `cd android && fastlane android generate_metadata_only` を再実行して `store_metadata/` を同期する。
+- 最終確認で `python3 scripts/check_release_quality.py --strict-metadata-lengths` を実行し、推奨文字数外を残さない。
+
+## エラーチェック手順（必須）
+- 変更後は `flutter analyze` と `flutter test`（全テスト。少なくとも `test/screenshot_catchcopy_layout_test.dart` を含む）を実行し、エラーがないことを確認する。
+- `ruby -c ios/fastlane/Fastfile` と `ruby -c android/fastlane/Fastfile` でFastlane構文を確認する（Fastfile は **スマートクォートを使わず** 通常の `"` / `'` のみとする。編集後に構文エラーがないか必ず確認する）。
+- Fastlane 実行は Gemfile があるため、可能なら **`bundle exec fastlane`** を用いる（警告回避・依存整合）。
+- 最終的に `python3 scripts/check_release_quality.py --strict-metadata-lengths` が `OK` になるまで修正を継続する。
+
+## スクリーンショット運用（推奨）
+- 通常運用は iOS スクリーンショットのみを既定とし、Android スクリーンショットは Android 申請時のみ実行する。
+- 日常のチェックでは iOS を優先し、Android は明示的な申請タイミングまで省略してよい。
+- iOS スクリーンショットは iPhone と iPad を同一実行で取得することを基本とする。
+- `scripts/release_preflight.sh` は既定で iOS のみ実行し、Android を含める場合は `--with-android` を明示指定する（`android` / `all` は互換運用）。
+- iOS スクリーンショットは `generate_screenshots.sh` で **複数シミュレータを既定同時起動**できる（`IOS_DEVICE_SET=both` かつ `IOS_PARALLEL_DEVICES` 未指定時は iPhone+iPad を並列）。負荷で不安定なときだけ `IOS_PARALLEL_DEVICES=1` で直列にする。
+- Android 側の端末並列は `MAX_PARALLEL_DEVICES` で制御し、不安定時は `1` を推奨する。
+- `scripts/generate_screenshots_locales_parallel.sh` の並列撮影は不安定時の原因となるため、通常運用では無効（必要時のみ明示許可）とする。
+- 撮影用 integration test は、固定待ち（`pumpAndSettle()` の多用）で時間が伸びないよう「必要な Widget が表示されたら進む」方式を優先する（`integration_test/screenshot_test.dart`）。

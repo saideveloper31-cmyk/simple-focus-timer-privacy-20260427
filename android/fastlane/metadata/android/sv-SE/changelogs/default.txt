@@ -1,0 +1,1 @@
+Mindre buggar har atgardats och prestandan har forbattrats.
